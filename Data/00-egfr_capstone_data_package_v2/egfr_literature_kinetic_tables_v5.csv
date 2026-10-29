@@ -1,0 +1,402 @@
+source,table,row_type,variant,compound,measure,relation,value,sd,units,note
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,WT,,kcat,=,0.026,0.002,s^-1,n=3 mean+/-SD; Km assay with 2 mM MnCl2
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,WT,,Km_ATP,=,6,4,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,WT,,Km_peptide,>,5000,,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insASV,,kcat,=,0.994,0.079,s^-1,n=3 mean+/-SD; Km assay with 2 mM MnCl2
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insASV,,Km_ATP,=,39,12,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insASV,,Km_peptide,=,489,148,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insSVD,,kcat,=,0.710,0.041,s^-1,n=3 mean+/-SD; Km assay with 2 mM MnCl2
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insSVD,,Km_ATP,=,27,7,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,insSVD,,Km_peptide,=,212,43,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R,,kcat,=,1.063,0.057,s^-1,n=3 mean+/-SD; Km assay with 2 mM MnCl2
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R,,Km_ATP,=,79,14,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R,,Km_peptide,=,3542,1129,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R/T790M,,kcat,=,0.880,0.093,s^-1,n=3 mean+/-SD; Km assay with 2 mM MnCl2
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R/T790M,,Km_ATP,=,15,7,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table1,kinetics,L858R/T790M,,Km_peptide,=,481,238,uM,n=3 mean+/-SD
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Gefitinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Gefitinib,IC50,=,40,12,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Gefitinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Gefitinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Gefitinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Gefitinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Lapatinib,IC50,=,0.5,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Lapatinib,IC50,=,3.5,1.0,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Lapatinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Lapatinib,IC50,=,136,60,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Lapatinib,IC50,=,212,122,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Lapatinib,IC50,=,9.9,5.9,nM,1 mM ATP HTRF; n=3 in triplicate; class=1st gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Afatinib,IC50,=,2.6,1.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Afatinib,IC50,=,0.7,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Afatinib,IC50,=,3.0,0.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Afatinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Afatinib,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Afatinib,IC50,=,267,31,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Neratinib,IC50,=,0.5,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Neratinib,IC50,=,0.3,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Neratinib,IC50,=,14,6,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Neratinib,IC50,=,33,13,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Neratinib,IC50,=,348,250,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Neratinib,IC50,=,11,5,nM,1 mM ATP HTRF; n=3 in triplicate; class=2nd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Osimertinib,IC50,=,9.6,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Osimertinib,IC50,=,6.0,3.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Osimertinib,IC50,=,1.3,0.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Osimertinib,IC50,=,2.4,0.5,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Osimertinib,IC50,=,2.6,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Osimertinib,IC50,=,11.8,6.7,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Olmutinib,IC50,=,73,32,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Olmutinib,IC50,=,25,6,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Olmutinib,IC50,=,1.2,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Olmutinib,IC50,=,69,21,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Olmutinib,IC50,=,122,43,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Olmutinib,IC50,=,44,4,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,WZ4002,IC50,=,63,26,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,WZ4002,IC50,=,16,3,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,WZ4002,IC50,=,2.6,0.7,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,WZ4002,IC50,=,105,39,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,WZ4002,IC50,=,126,31,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,WZ4002,IC50,=,68,7,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Naquotinib,IC50,=,79,54,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Naquotinib,IC50,=,13,3,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Naquotinib,IC50,=,1.2,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Naquotinib,IC50,=,133,18,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Naquotinib,IC50,=,409,192,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Naquotinib,IC50,=,74,18,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Mavelertinib,IC50,=,4.3,1.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Mavelertinib,IC50,=,3.8,0.8,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Mavelertinib,IC50,=,3.2,0.9,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Mavelertinib,IC50,=,14,3,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Mavelertinib,IC50,=,24,8,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Mavelertinib,IC50,=,11,2,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Nazartinib,IC50,=,56,22,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Nazartinib,IC50,=,19,4,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Nazartinib,IC50,=,6.2,1.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Nazartinib,IC50,=,150,48,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Nazartinib,IC50,=,304,130,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Nazartinib,IC50,=,78,11,nM,1 mM ATP HTRF; n=3 in triplicate; class=3rd gen covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,BI-4020,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,BI-4020,IC50,=,69,18.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,BI-4020,IC50,=,0.4,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,BI-4020,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,BI-4020,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,BI-4020,IC50,=,427,32,nM,1 mM ATP HTRF; n=3 in triplicate; class=4th gen reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,EAI045,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,EAI045,IC50,=,9.3,1.7,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,EAI045,IC50,=,10,2.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,EAI045,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,EAI045,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,EAI045,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,EAI002,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,EAI002,IC50,=,861,188,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,EAI002,IC50,=,167,31,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,EAI002,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,EAI002,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,EAI002,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,JBJ-09-063,IC50,=,1.5,0.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,JBJ-09-063,IC50,=,0.8,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,JBJ-09-063,IC50,=,0.9,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,JBJ-09-063,IC50,=,28,6,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,JBJ-09-063,IC50,=,192,68,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,JBJ-09-063,IC50,=,20,1,nM,1 mM ATP HTRF; n=3 in triplicate; class=allosteric; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,BAY-33,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,BAY-33,IC50,=,4.5,1.0,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,BAY-33,IC50,=,227,132,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,BAY-33,IC50,=,2.4,0.5,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,BAY-33,IC50,=,3.8,1.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,BAY-33,IC50,=,2.1,0.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,BAY-568,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,BAY-568,IC50,=,28.3,38.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,BAY-568,IC50,>,1000,,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,BAY-568,IC50,=,0.09,0.03,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,BAY-568,IC50,=,0.21,0.04,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,BAY-568,IC50,=,0.11,0.07,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 reversible; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,TAS6417,IC50,=,34,25,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,TAS6417,IC50,=,3.2,0.6,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,TAS6417,IC50,=,1.1,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,TAS6417,IC50,=,16,4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,TAS6417,IC50,=,6.0,1.9,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,TAS6417,IC50,=,4.1,0.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,Poziotinib,IC50,=,0.3,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,Poziotinib,IC50,=,0.7,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,Poziotinib,IC50,=,0.9,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,Poziotinib,IC50,=,0.6,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,Poziotinib,IC50,=,0.9,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,Poziotinib,IC50,=,0.3,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,TAK-788,IC50,=,4.4,1.5,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,TAK-788,IC50,=,0.6,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,TAK-788,IC50,=,0.6,0.2,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,TAK-788,IC50,=,1.4,0.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,TAK-788,IC50,=,1.7,0.4,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,TAK-788,IC50,=,1.3,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,WT,BDTX-189,IC50,=,0.3,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R,BDTX-189,IC50,=,0.3,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,L858R/T790M,BDTX-189,IC50,=,1.5,0.3,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insASV,BDTX-189,IC50,=,2.1,0.7,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insSVD,BDTX-189,IC50,=,55,18,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Zhao2024_PNAS_PMC11551396,Table2,inhibition,insNPG,BDTX-189,IC50,=,0.8,0.1,nM,1 mM ATP HTRF; n=3 in triplicate; class=ex20 covalent; WT enzyme 5nM/30min vs mutants 0.5nM/10min; tight-binding caveat on low IC50
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,Wild-type,,Km_ATP,=,2.7,,uM,Carna cat 08-115; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Wild-type,,ATP_conc_at_Km_condition,=,5,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Wild-type,,enzyme_conc_Km_condition,=,3.22,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Wild-type,,enzyme_conc_1mMATP_condition,=,3.22,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,L858R,,Km_ATP,=,9.8,,uM,Carna cat 08-502; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R,,ATP_conc_at_Km_condition,=,10,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R,,enzyme_conc_Km_condition,=,1.87,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R,,enzyme_conc_1mMATP_condition,=,0.93,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,Ex19del,,Km_ATP,=,19,,uM,Carna cat 08-527; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del,,ATP_conc_at_Km_condition,=,25,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del,,enzyme_conc_Km_condition,=,0.58,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del,,enzyme_conc_1mMATP_condition,=,0.29,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,L858R+T790M,,Km_ATP,=,1.9,,uM,Carna cat 08-510; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+T790M,,ATP_conc_at_Km_condition,=,2,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+T790M,,enzyme_conc_Km_condition,=,4.38,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+T790M,,enzyme_conc_1mMATP_condition,=,2.19,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,Ex19del+T790M,,Km_ATP,=,5.4,,uM,Carna cat 08-528; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M,,ATP_conc_at_Km_condition,=,5,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M,,enzyme_conc_Km_condition,=,2.88,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M,,enzyme_conc_1mMATP_condition,=,0.72,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,L858R+C797S,,Km_ATP,=,4.1,,uM,Carna cat 08-563; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+C797S,,ATP_conc_at_Km_condition,=,5,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+C797S,,enzyme_conc_Km_condition,=,2.48,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+C797S,,enzyme_conc_1mMATP_condition,=,1.03,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,Ex19del+C797S,,Km_ATP,=,8.2,,uM,Carna cat 08-564; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+C797S,,ATP_conc_at_Km_condition,=,10,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+C797S,,enzyme_conc_Km_condition,=,1.16,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+C797S,,enzyme_conc_1mMATP_condition,=,0.48,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,L858R+T790M+C797S,,Km_ATP,=,0.85,,uM,Carna cat 08-559; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,L858R+T790M+C797S,,enzyme_conc_1mMATP_condition,=,2.62,,nM,L858R+T790M+C797S has no Km-condition assay (failed prespecified criteria)
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,kinetics,Ex19del+T790M+C797S,,Km_ATP,=,1.8,,uM,Carna cat 08-565; apparent Michaelis constant
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M+C797S,,ATP_conc_at_Km_condition,=,2,,uM,"ATP used in Km,ATP-condition assay"
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M+C797S,,enzyme_conc_Km_condition,=,3.55,,nM,
+Melis2026_FrontOncol_PMC13634975,SuppTableS1,assay_condition,Ex19del+T790M+C797S,,enzyme_conc_1mMATP_condition,=,0.89,,nM,
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,osimertinib,IC50,=,12.5,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,osimertinib,IC50,=,2.82,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,osimertinib,IC50,=,2.36,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,osimertinib,IC50,=,1.57,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,osimertinib,IC50,=,1.41,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,osimertinib,IC50,=,574,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,osimertinib,IC50,=,304,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,osimertinib,IC50,n.d.,,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,osimertinib,IC50,=,125,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,osimertinib,IC50,=,1510,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,osimertinib,IC50,=,52.5,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,osimertinib,IC50,=,15.8,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,osimertinib,IC50,=,155,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,osimertinib,IC50,=,41.0,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,osimertinib,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,osimertinib,IC50,=,3880,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,osimertinib,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,osimertinib,IC50,=,7130,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,BLU-945,IC50,=,86.0,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,BLU-945,IC50,=,7.61,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,BLU-945,IC50,=,40.2,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,BLU-945,IC50,=,4.70,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,BLU-945,IC50,=,2.53,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,BLU-945,IC50,=,6.32,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,BLU-945,IC50,=,38.5,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,BLU-945,IC50,n.d.,,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,BLU-945,IC50,=,7.30,,nM,"at Km,ATP; MSA Carna; reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,BLU-945,IC50,=,1490,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,BLU-945,IC50,=,409,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,BLU-945,IC50,=,504,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,BLU-945,IC50,=,367,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,BLU-945,IC50,=,95.2,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,BLU-945,IC50,=,306,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,BLU-945,IC50,=,550,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,BLU-945,IC50,=,217,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,BLU-945,IC50,=,79.2,,nM,at 1 mM ATP; MSA Carna; reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,JBJ-09-063,IC50,=,17.5,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,JBJ-09-063,IC50,=,26.9,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,JBJ-09-063,IC50,>,10000,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,JBJ-09-063,IC50,=,35.3,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,JBJ-09-063,IC50,>,10000,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,JBJ-09-063,IC50,=,32.9,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,JBJ-09-063,IC50,>,10000,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,JBJ-09-063,IC50,n.d.,,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,JBJ-09-063,IC50,>,10000,,nM,"at Km,ATP; MSA Carna; allosteric reversible"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,JBJ-09-063,IC50,=,148,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,JBJ-09-063,IC50,=,26.6,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,JBJ-09-063,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,JBJ-09-063,IC50,=,69.0,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,JBJ-09-063,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,JBJ-09-063,IC50,=,52.2,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,JBJ-09-063,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,JBJ-09-063,IC50,=,54.9,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,JBJ-09-063,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; allosteric reversible
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,silevertinib,IC50,=,0.265,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,silevertinib,IC50,=,0.219,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,silevertinib,IC50,=,0.144,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,silevertinib,IC50,=,149,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,silevertinib,IC50,=,122,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,silevertinib,IC50,=,0.348,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,silevertinib,IC50,=,0.226,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,silevertinib,IC50,n.d.,,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,silevertinib,IC50,=,514,,nM,"at Km,ATP; MSA Carna; covalent on C797 variants"
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Wild-type,silevertinib,IC50,=,10.7,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R,silevertinib,IC50,=,1.86,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del,silevertinib,IC50,=,1.05,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M,silevertinib,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M,silevertinib,IC50,=,7190,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+C797S,silevertinib,IC50,=,2.97,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+C797S,silevertinib,IC50,=,1.32,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,L858R+T790M+C797S,silevertinib,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table2,inhibition,Ex19del+T790M+C797S,silevertinib,IC50,>,10000,,nM,at 1 mM ATP; MSA Carna; covalent on C797 variants
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,osimertinib,kinact,=,5.60e-3,,s^-1,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,osimertinib,KI,=,17.9,,nM,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,BLU-945,ka,=,1.18e5,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,BLU-945,kd,=,2.53e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,BLU-945,KD,=,2.15,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,JBJ-09-063,ka,=,7.02e4,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,JBJ-09-063,kd,=,2.17e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,JBJ-09-063,KD,=,3.09,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,silevertinib,kinact,=,3.73e-3,,s^-1,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R,silevertinib,KI,=,1.91,,nM,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,osimertinib,ka,=,5.66e5,,L/mol/s,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,osimertinib,kd,=,1.16e-1,,s^-1,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,osimertinib,KD,=,205,,nM,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,BLU-945,ka,=,4.89e5,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,BLU-945,kd,=,7.18e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,BLU-945,KD,=,1.47,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,JBJ-09-063,ka,=,2.82e4,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,JBJ-09-063,kd,=,5.26e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,JBJ-09-063,KD,=,18.6,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,silevertinib,ka,=,5.50e6,,L/mol/s,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,silevertinib,kd,=,1.85e-4,,s^-1,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+C797S,silevertinib,KD,=,0.0337,,nM,SPR Biacore; reversible on C797S
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M,osimertinib,kinact,=,4.38e-3,,s^-1,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M,osimertinib,KI,=,13.5,,nM,SPR Biacore; covalent 2-state fit
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M,JBJ-09-063,ka,=,7.55e3,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M,JBJ-09-063,kd,=,1.92e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M,JBJ-09-063,KD,=,25.4,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M+C797S,JBJ-09-063,ka,=,1.84e4,,L/mol/s,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M+C797S,JBJ-09-063,kd,=,3.06e-4,,s^-1,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table3,binding_kinetics,L858R+T790M+C797S,JBJ-09-063,KD,=,34.6,,nM,SPR Biacore; 
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC827 [Ex19del+amplification],osimertinib,IC50,=,5.09,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC827 [Ex19del+amplification],BLU-945,IC50,=,347,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC827 [Ex19del+amplification],JBJ-09-063,IC50,=,15700,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC827 [Ex19del+amplification],silevertinib,IC50,=,0.355,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC4006 [Ex19del],osimertinib,IC50,=,17.7,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC4006 [Ex19del],BLU-945,IC50,=,754,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC4006 [Ex19del],JBJ-09-063,IC50,=,13400,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,HCC4006 [Ex19del],silevertinib,IC50,=,0.514,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1650 [Ex19del (+PTEN del)],osimertinib,IC50,=,17.8,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1650 [Ex19del (+PTEN del)],BLU-945,IC50,>,31600,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1650 [Ex19del (+PTEN del)],JBJ-09-063,IC50,=,14100,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1650 [Ex19del (+PTEN del)],silevertinib,IC50,=,0.120,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,PC-9 [Ex19del],osimertinib,IC50,=,13.9,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,PC-9 [Ex19del],BLU-945,IC50,=,1850,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,PC-9 [Ex19del],JBJ-09-063,IC50,=,6500,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,PC-9 [Ex19del],silevertinib,IC50,=,0.839,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,11-18 [L858R],osimertinib,IC50,=,18.8,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,11-18 [L858R],BLU-945,IC50,=,722,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,11-18 [L858R],JBJ-09-063,IC50,=,109,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,11-18 [L858R],silevertinib,IC50,=,2.73,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 [L858R+T790M],osimertinib,IC50,=,11.7,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 [L858R+T790M],BLU-945,IC50,=,126,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 [L858R+T790M],JBJ-09-063,IC50,=,12.0,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 [L858R+T790M],silevertinib,IC50,=,755,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 1 [L858R+T790M+C797S],osimertinib,IC50,=,2950,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 1 [L858R+T790M+C797S],BLU-945,IC50,=,109,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 1 [L858R+T790M+C797S],JBJ-09-063,IC50,=,8.64,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 1 [L858R+T790M+C797S],silevertinib,IC50,=,2530,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 2 [L858R+T790M+C797S],osimertinib,IC50,=,3550,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 2 [L858R+T790M+C797S],BLU-945,IC50,=,123,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 2 [L858R+T790M+C797S],JBJ-09-063,IC50,=,4.68,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 2 [L858R+T790M+C797S],silevertinib,IC50,=,2710,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 3 [L858R+T790M+C797S],osimertinib,IC50,=,3860,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 3 [L858R+T790M+C797S],BLU-945,IC50,=,116,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 3 [L858R+T790M+C797S],JBJ-09-063,IC50,=,33.8,,nM,"CellTiter-Glo viability, 72h"
+Melis2026_FrontOncol_PMC13634975,Table4,cellular_viability,NCI-H1975 C797S clone 3 [L858R+T790M+C797S],silevertinib,IC50,=,4130,,nM,"CellTiter-Glo viability, 72h"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,WT,,Km_ATP,=,12,3,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,WT,,Km_peptide,=,406,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,WT,,kcat,=,0.042,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-A750insP,erlotinib,IC50,=,232,48,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-A750insP,afatinib,IC50,=,36,15,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-A750insP,osimertinib,IC50,=,65,21,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-A750insP,erlotinib,KI,=,5.3,1.5,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-A750insP,,Km_ATP,=,23,6,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-A750insP,,Km_peptide,=,15,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-A750insP,,kcat,=,0.91,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L747P,erlotinib,IC50,=,141,17,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L747P,afatinib,IC50,=,37,4,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L747P,osimertinib,IC50,=,159,89,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L747P,erlotinib,KI,=,6.2,4.0,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L747P,,Km_ATP,=,21,6,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L747P,,Km_peptide,=,52,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L747P,,kcat,=,0.84,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-E749,erlotinib,IC50,=,108,17*,nM,IC50: 1 mM ATP; 1 uM TKD then /10 correction; n=3; tight-binding caveat acknowledged by authors
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-E749,afatinib,IC50,=,42,4*,nM,IC50: 1 mM ATP; 1 uM TKD then /10 correction; n=3; tight-binding caveat acknowledged by authors
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-E749,osimertinib,IC50,>,1000,,nM,IC50: 1 mM ATP; 1 uM TKD then /10 correction; n=3; tight-binding caveat acknowledged by authors
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-E749,,Km_ATP,=,13,8,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-E749,,kcat,=,0.052,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-A750,erlotinib,IC50,=,31,8,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-A750,afatinib,IC50,=,27,9,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-A750,osimertinib,IC50,=,37,17,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-A750,,Km_ATP,=,158,24,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-A750,,Km_peptide,=,261,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-A750,,kcat,=,0.60,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-T751insA,erlotinib,IC50,=,20,3,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-T751insA,afatinib,IC50,=,8,1,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dE746-T751insA,osimertinib,IC50,=,11,2,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-T751insA,,Km_ATP,=,240,59,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-T751insA,,Km_peptide,=,156,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dE746-T751insA,,kcat,=,0.12,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-T751insP,erlotinib,IC50,=,14,5,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-T751insP,afatinib,IC50,=,6,2,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-T751insP,osimertinib,IC50,=,7,2,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-T751insP,,Km_ATP,=,164,48,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-T751insP,,Km_peptide,=,38,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-T751insP,,kcat,=,0.16,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-P753insS,erlotinib,IC50,=,37,10,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-P753insS,afatinib,IC50,=,23,3,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-P753insS,osimertinib,IC50,=,26,16,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dL747-P753insS,erlotinib,KI,=,4.2,1.7,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-P753insS,,Km_ATP,=,101,22,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-P753insS,,Km_peptide,=,292,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dL747-P753insS,,kcat,=,0.49,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dS752-I759,erlotinib,IC50,=,25,5,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dS752-I759,afatinib,IC50,=,20,7,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,dS752-I759,osimertinib,IC50,=,22,7,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dS752-I759,,Km_ATP,=,91,25,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dS752-I759,,Km_peptide,=,80,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,dS752-I759,,kcat,=,1.2,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R,erlotinib,IC50,=,75,12,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R,afatinib,IC50,=,23,2,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R,osimertinib,IC50,=,52,2,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R,erlotinib,KI,=,4.7,2.3,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R,,Km_ATP,=,74,14,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R,,Km_peptide,=,218,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R,,kcat,=,1.4,,s^-1,afatinib-corrected active enzyme
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R+T790M,erlotinib,IC50,~,10000,,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R+T790M,afatinib,IC50,=,92,23,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R+T790M,osimertinib,IC50,=,101,24,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,inhibition,L858R+T790M,erlotinib,KI,=,41,14,nM,"IC50: 1 mM ATP, 10 mM MgCl2, 10 uM peptide, 30C, 100 nM TKD; n=3; tight-binding caveat acknowledged by authors"
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R+T790M,,Km_ATP,=,45,6,uM,
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R+T790M,,Km_peptide,=,99,,uM,n=1 estimate
+Beyett2022_NatCommun_PMC9649653,Table1,kinetics,L858R+T790M,,kcat,=,6.6,,s^-1,afatinib-corrected active enzyme
+Yun2008_PNAS_PMC2538882,Table2,kinetics,WT,,Km_ATP,=,5.2,0.2,uM,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,WT,,kcat,=,0.026,,s^-1,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,T790M,,Km_ATP,=,5.9,0.1,uM,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,T790M,,kcat,=,0.137,,s^-1,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,L858R,,Km_ATP,=,148,4,uM,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,L858R,,kcat,=,1.484,,s^-1,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,L858R+T790M,,Km_ATP,=,8.4,0.3,uM,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table2,kinetics,L858R+T790M,,kcat,=,0.456,,s^-1,"Kinetics: ATP/NADH-coupled 96-well, triplicate, 0.5 mg/ml BSA, 2 mM MnCl2, 1 mM PEP, 1 mM TCEP, 0.1 M MOPS pH 7.5, 5 mM poly-Glu4Tyr1 peptide, 0.5 mM NADH, 0.5 uM EGFR kinase, varied ATP; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,WT,gefitinib,Kd,=,35.3,0.4,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,WT,AEE788,Kd,=,5.3,0.3,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,T790M,gefitinib,Kd,=,4.6,0.1,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,T790M,AEE788,Kd,=,27.6,0.7,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,L858R,gefitinib,Kd,=,2.4,0.1,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,L858R,AEE788,Kd,=,1.1,0.1,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,L858R+T790M,gefitinib,Kd,=,10.9,0.6,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,Table1,binding,L858R+T790M,AEE788,Kd,=,18.6,0.5,nM,"intrinsic fluorescence quenching; lit-agent full-text read, relayed via main"
+Yun2008_PNAS_PMC2538882,n/a,assay_condition,,,note,=,,,,"Inhibition assay: 10 mM MgCl2, 1.25 mM ENAEYLRVA peptide, 10 uM or 1 mM ATP - metal AND peptide differ from Km assay, Km may not transfer even within paper; Fig3 qualitative gefitinib ATP shift only, no IC50 table"
+Zhou2009_Nature_PMC2879581,SI Full Methods + Fig S7 caption,assay_condition,WT and L858R/T790M,WZ4002 (covalent irreversible),enzyme IC50 assay conditions,=,,,,"Coupled ATP/NADH assay: 0.5 uM EGFR kinase (both WT and L858R/T790M, same format), 100 uM ATP, 2.5 mM poly[Glu4Tyr1], 2 mM MnCl2, 1 mM PEP, 0.5 mM NADH, PK/LDH coupling, 1 mM TCEP, 0.1 M HEPES pH 7.4, 0.5 mg/mL BSA; initial-velocity A340. SI PDF read directly (media.springernature.com 41586_2009_BFnature08622_MOESM284_ESM.pdf)."
+Zhou2009_Nature_PMC2879581,SI Full Methods,assay_condition,WT only,"WZ4002, gefitinib, HKI-272",enzyme IC50 assay conditions (secondary assay),=,,,,"GST-fusion kinase assay (Cell Signaling Tech cat. 7908): 60 mM HEPES pH 7.5, 5 mM MgCl2, 5 mM MnCl2, 3 mM Na3VO4, 1.25 mM DTT, 20 uM ATP, 1.5 uM PTP1B(Tyr66) biotinylated peptide, 50 ng EGFR; pTyr100 mAb detection. WT arm only per methods text."
+Zhou2009_Nature_PMC2879581,SI Fig S7 + main text,data_availability,WT and L858R/T790M,WZ4002 (covalent irreversible),enzyme IC50 values,=,,,,"Numeric enzyme IC50s sit in paywalled main-text body/curves (PMC2879581 full text publisher-blocked; only captions retrievable). SI Fig S7 shows curves; caption notes coupled-assay IC50s are inflated by 0.5 uM enzyme. Values remain UNVERIFIED until a numeric source is read. Covalent: IC50 time/preincubation-dependent; treat as such, not as reversible Ki."
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,WT,(assay property),Km_ATP,=,1.7,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,T790M,(assay property),Km_ATP,=,2.0,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,L858R,(assay property),Km_ATP,=,5.3,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,L858R/T790M,(assay property),Km_ATP,=,1.3,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,delE746_A750,(assay property),Km_ATP,=,2.8,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods (free full text),Km_ATP,delE746_A750/T790M,(assay property),Km_ATP,=,2.1,,uM,"Caliper mobility-shift LabChip3000; Invitrogen/Carna catalytic-domain constructs; 50mM HEPES pH7.5, 10mM MgCl2, 4mM MnCl2, 0.01% Brij-35, 1mM DTT; Genentech lab cluster - do not merge with Yun/Zhao/Melis Km"
+Lee2013_CancerDiscov_10.1158/2159-8290.CD-12-0357,Methods,assay_condition,all six arms,"PKC412, CEP-701, WZ4002, BIBW2992",Ki assay conditions,=,,,,30min inhibitor preinc; 5uM ATP + 1uM Fl-EEPLYWSFPAKKK peptide; 30min reaction (60min for T790M); EDTA stop; Morrison fit; Ki=Morrison_Ki/(1+[ATP]/Km). Enzyme nM: WT6/T790M17/L858R16/LR-TM9.2/del4/del-TM4.6. Ki comparison table is page image - values not extracted
