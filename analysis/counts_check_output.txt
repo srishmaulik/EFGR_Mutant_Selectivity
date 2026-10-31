@@ -1,0 +1,8 @@
+reported IC50 armed: 174 (174 expected)
+derived Ki: 24 (24) | inferred Ki: 1 (1) | covalent IC50: 1 (1)
+warhead-flagged among reported IC50: 164 (164 expected)
+screen-surviving: 10 (10)
+Zhao Counter({'numeric': 98, 'censored_or_approx': 22})
+Melis Counter({'numeric': 55, 'censored_or_approx': 13, 'nd': 4})
+Beyett Counter({'numeric': 28, 'censored_or_approx': 2})
+numeric-numeric WT-anchored literature pairs: 114 (114 expected)
