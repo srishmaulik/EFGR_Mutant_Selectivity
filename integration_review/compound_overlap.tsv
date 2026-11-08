@@ -1,0 +1,1005 @@
+molecule_chembl_id	acquired_activity_rows	existing_matching_rows	existing_files	overlap_status
+CHEMBL10	3	41	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 29, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 12}"	present_in_existing_inventory
+CHEMBL101253	3	30	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 30}"	present_in_existing_inventory
+CHEMBL103667	3	31	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 26, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL1081312	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL1172781	2	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL1172843	2	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL1173655	13	220	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 192, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 28}"	present_in_existing_inventory
+CHEMBL119385	3	27	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 27}"	present_in_existing_inventory
+CHEMBL120077	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL1229592	28	178	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 145, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 33}"	present_in_existing_inventory
+CHEMBL1230790	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL1233881	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL1233882	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL1234815	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL1240544	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1240703	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL1241104	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241142	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241143	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241144	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241145	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241299	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241481	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241482	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241483	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241484	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241578	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL1241579	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241674	1	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 16, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 7}"	present_in_existing_inventory
+CHEMBL1241675	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1241767	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242285	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242286	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242287	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242376	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242377	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242378	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242468	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242469	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242470	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242566	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242567	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242568	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242656	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242657	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242658	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242748	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242749	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242750	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242844	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL1242845	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL124660	7	46	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 32, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 14}"	present_in_existing_inventory
+CHEMBL1328065	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL1336	6	56	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 56}"	present_in_existing_inventory
+CHEMBL13485	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL14762	3	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL168	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL1721885	3	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 23}"	present_in_existing_inventory
+CHEMBL180022	1	66	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 57, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 9}"	present_in_existing_inventory
+CHEMBL1873475	2	63	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 60, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL191003	3	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 11}"	present_in_existing_inventory
+CHEMBL2029425	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029426	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029427	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL2029428	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029429	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029430	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029431	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029432	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029433	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL2029434	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029435	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029436	5	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029437	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029438	10	33	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 25, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 8}"	present_in_existing_inventory
+CHEMBL2029439	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029440	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029441	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2029442	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL2029443	10	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2032376	5	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2032377	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2032378	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2032379	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2032380	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL2110732	1	38	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 38}"	present_in_existing_inventory
+CHEMBL215152	3	34	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 25, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 9}"	present_in_existing_inventory
+CHEMBL2178352	11	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL2178368	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL2179119	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL221959	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL223360	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL2310642	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL2403108	3	22	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 20, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL2426280	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL2426281	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL2426282	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL244948	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL24828	7	68	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 56, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 12}"	present_in_existing_inventory
+CHEMBL258726	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL258805	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL258940	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL259084	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL261238	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL261849	3	33	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 33}"	present_in_existing_inventory
+CHEMBL278041	3	17	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL29197	2	54	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 54}"	present_in_existing_inventory
+CHEMBL296468	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL31965	4	93	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 78, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 15}"	present_in_existing_inventory
+CHEMBL321494	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL3219125	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219126	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL3219127	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219128	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219129	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219130	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219131	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL3219132	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219133	5	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219134	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219135	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219347	5	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3219348	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL328216	1	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL3353410	127	538	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 440, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 98}"	present_in_existing_inventory
+CHEMBL336113	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL3414623	10	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9}"	present_in_existing_inventory
+CHEMBL3545154	9	48	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 45, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL3545308	8	158	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 139, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 19}"	present_in_existing_inventory
+CHEMBL3545311	68	152	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 119, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 33}"	present_in_existing_inventory
+CHEMBL3545360	1	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL35820	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL3758283	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758502	5	15	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 11, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3758602	5	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3758646	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758700	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758739	5	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL3758773	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758830	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758862	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758871	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758921	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758948	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758954	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758958	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758959	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3758981	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759002	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759096	5	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL3759135	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759442	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759499	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759615	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759696	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759761	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3759935	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3760038	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3760058	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL3760072	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL387187	3	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL388978	6	108	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 82, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 22, ""Data/01-egfr_new_data_2026-10-16/pubchem_ncgc_matched_panel.csv"": 4}"	present_in_existing_inventory
+CHEMBL4060003	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4060039	3	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4060103	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4061043	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4061473	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4061829	2	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL4062543	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4062722	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL406375	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4064942	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4065517	3	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4067255	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4068092	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL406845	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4068763	6	22	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 20, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4068839	2	33	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 32, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4069284	3	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4070707	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4071012	6	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL4071180	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4071368	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4071463	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4074766	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL407534	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4076363	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4076854	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4078963	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4079393	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4079501	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4079566	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4080424	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4081732	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4081860	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4082000	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4082362	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4082884	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4084248	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL408565	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4086078	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4086878	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4087268	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4088277	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4089279	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4089601	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4089863	6	21	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 17, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL4089892	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4090330	3	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4090601	7	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4090686	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4091569	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4091991	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4092003	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4094927	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4094959	5	16	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 6}"	present_in_existing_inventory
+CHEMBL4095447	5	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4096980	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4097594	3	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4098072	15	39	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 34, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4098412	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4098444	6	21	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 17, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL4098500	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4100377	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4100777	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4100860	10	16	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 13, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4101193	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4101719	4	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4102224	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4102577	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4103757	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4105526	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL411901	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4125764	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4125840	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4126810	4	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4127809	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4127897	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4129138	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4129209	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4129287	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4203001	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4203016	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4204139	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4204801	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4204983	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4206166	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4206288	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4206716	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4207984	7	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4208673	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4209019	7	15	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4209801	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4212884	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4214567	10	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 21, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4214588	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4215076	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4215080	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4217992	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4218431	7	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10}"	present_in_existing_inventory
+CHEMBL4225306	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4225565	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4225777	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4225951	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4226151	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4226676	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4226937	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4227084	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4228518	8	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4284413	8	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL428690	3	34	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 27, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 7}"	present_in_existing_inventory
+CHEMBL4294743	6	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4297865	7	25	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 20, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4303523	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL437612	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL44	1	15	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 15}"	present_in_existing_inventory
+CHEMBL440084	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10}"	present_in_existing_inventory
+CHEMBL4437863	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4438748	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4441037	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4441244	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4441440	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4443062	2	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 14}"	present_in_existing_inventory
+CHEMBL4443483	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4446124	2	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4446953	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4447036	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4447289	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4447962	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4448107	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4448148	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4448691	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4449391	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4450843	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4451538	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4452906	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4454172	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4456266	3	25	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4456359	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4456487	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4457447	14	55	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 47, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 8}"	present_in_existing_inventory
+CHEMBL4457885	2	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4458437	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4460981	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4463005	2	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4463012	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4465103	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4465497	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4467561	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4470692	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4471235	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4473365	3	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4474196	2	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4475546	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4513286	4	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 10}"	present_in_existing_inventory
+CHEMBL4514452	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4516287	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4516635	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4517633	6	28	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 25, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4519305	2	18	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 17, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4519470	2	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4520341	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4520788	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4520903	1	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL4521381	5	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4527132	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4530686	1	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 13}"	present_in_existing_inventory
+CHEMBL4531250	4	26	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 25, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4531697	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4531827	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4533337	1	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL4534719	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4535474	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4537422	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4537790	4	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4538066	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4540442	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4546553	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4547475	3	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4551202	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4554092	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4556670	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4558227	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4558528	1	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 13}"	present_in_existing_inventory
+CHEMBL4559807	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4560998	2	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4565374	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4565984	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4575583	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4576802	2	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4581316	3	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4582933	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4583178	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4588786	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4593016	2	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4593609	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4634634	5	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL4639459	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4640686	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4641096	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4642177	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4645434	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4647073	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4649261	9	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12}"	present_in_existing_inventory
+CHEMBL4650281	1	20	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4650319	6	45	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 41, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL4744138	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4744973	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4745195	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4747958	2	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4752022	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL4753389	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL475584	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4758107	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4761468	2	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL477772	3	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 23}"	present_in_existing_inventory
+CHEMBL4780534	1	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL4780903	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4786787	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4790568	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL4795878	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL4797395	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4799276	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4800367	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL483321	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4846276	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4847264	7	25	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 20, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4850239	7	25	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 20, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL4851176	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4852664	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4854693	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4855850	3	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL4856343	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL4859375	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4860202	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4860398	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL486400	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4865792	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL4866102	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL4866162	6	18	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 14, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL4868614	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4873392	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL4873506	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL4873600	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL491473	3	21	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 14, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 7}"	present_in_existing_inventory
+CHEMBL5070579	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5071181	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5072451	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5075204	2	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5076881	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5076986	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5077378	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5077866	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5078413	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5078816	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5079081	3	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5080676	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5081174	4	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5081252	3	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5081299	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5081817	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5082074	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5082394	3	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5083034	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5084760	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5084983	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5085143	2	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5085816	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5086066	4	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5086182	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5086211	3	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5086894	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5087139	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5087264	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5087610	3	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5087815	4	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5087931	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5087994	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5088423	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5088907	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5089161	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5089336	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5089912	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5090133	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5091683	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5093402	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5093625	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5093794	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5094237	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5094406	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5094480	4	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5095169	2	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 14}"	present_in_existing_inventory
+CHEMBL5169346	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5169450	6	20	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 17, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5169943	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5170303	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5170653	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5172251	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5172338	6	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5172794	7	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5173517	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5173534	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5173596	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5174109	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5174232	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5174418	3	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 12, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5175316	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5175924	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5176129	4	18	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 16, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5176258	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5176295	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5176897	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5178971	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5179023	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5179214	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5179288	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5179357	9	15	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 6}"	present_in_existing_inventory
+CHEMBL5179495	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5180070	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5180388	6	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL5180778	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5180830	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5180839	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5180848	6	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5180894	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5180914	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5181237	1	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 11, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5181437	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5181487	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5181684	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5182465	4	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 14}"	present_in_existing_inventory
+CHEMBL5183329	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5183865	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5184313	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5185330	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5185772	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5185864	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5185922	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5185999	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5186680	6	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL5186794	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5187169	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5187375	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5187838	4	18	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 16, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5188272	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5188281	6	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5188373	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5188618	6	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5188940	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5188948	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5189183	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5190204	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5190227	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5190294	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5190513	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5191292	6	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5191366	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5192038	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5192223	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5193027	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5193123	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5193149	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5193609	3	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5194174	7	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5194245	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5194285	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5195137	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5195167	3	20	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 18, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5195321	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5195358	6	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5195531	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5195904	5	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5196024	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5196064	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5196209	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5196254	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5196495	2	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5197545	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5197952	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5198314	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5198368	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5199106	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5199169	6	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5199678	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5200385	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5200598	6	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5201250	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5201287	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5201387	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5201543	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5201846	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5202381	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5203041	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5203220	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5203385	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5203640	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5203821	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5204446	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5204749	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5205022	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5205073	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5205581	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5206110	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5206164	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5206298	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5206444	1	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5206476	3	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5206600	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5206683	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5206697	4	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5206715	7	14	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 6}"	present_in_existing_inventory
+CHEMBL5206817	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5207083	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5207949	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5208312	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5208349	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5209075	6	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5209094	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5209276	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5209545	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5218780	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5218879	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5219777	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5220061	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5220529	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL522892	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL5265927	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5266601	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5266649	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5266759	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5266919	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5267136	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5267362	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5267924	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5268062	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5268092	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5268781	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5268867	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5269317	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5269375	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5270309	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5270693	5	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5270822	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5270938	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5271155	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5271568	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5271930	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5272004	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5272747	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5273000	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5273197	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5273261	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5273342	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5273819	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5273994	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5274514	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5274670	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5274692	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5275486	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5275642	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5277339	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5277739	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5278657	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5279933	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5280082	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5280288	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5280292	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5280471	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5280575	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5280664	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5280967	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281140	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281167	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281205	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281434	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5281741	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281748	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5281945	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5282516	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5282641	6	9	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5283507	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5283714	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5284115	2	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5284179	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5284701	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5284848	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5284866	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5284924	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5285052	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5285308	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5286007	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5286014	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5286055	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5286636	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5287229	5	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5287438	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5288249	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5288276	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5288888	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5288957	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5289304	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5289352	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5289511	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5289859	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5290095	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5290340	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5290503	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5290583	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5290879	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5290971	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL535	6	47	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 47}"	present_in_existing_inventory
+CHEMBL5393923	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5394606	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5394752	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5395370	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5395650	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5395951	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL5396086	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5396183	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5396915	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5397111	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5397162	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5397642	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5397801	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5397983	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5398800	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5398817	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5398855	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5398953	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5399653	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5400143	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5400219	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5401094	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5401125	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5401490	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5401500	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5401604	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5401619	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5401625	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5401705	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5401943	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5402031	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5402235	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5402816	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5403085	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5403588	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5403617	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5404315	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5405163	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5405222	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5405276	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5405341	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5405737	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5406084	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5406303	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5406587	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5407309	8	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5407489	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5408433	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5408900	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5408941	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5409629	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5410422	4	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5411267	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5411347	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5411377	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5411535	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5411886	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5412108	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5412305	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5412768	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5412895	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5413061	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5413239	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5413341	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL5413772	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5414141	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5414512	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5414627	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5414782	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL5414792	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5415311	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5415418	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5415613	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5415774	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5416252	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5416267	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5416410	3	44	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 32, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 12}"	present_in_existing_inventory
+CHEMBL5416489	6	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5416812	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5417219	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5417458	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5418313	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5418390	8	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5418539	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5418665	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5419002	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5419099	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5419101	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5419670	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5419895	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5419934	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5420623	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5420774	8	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5420820	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5420857	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5420945	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5421809	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5422383	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5422588	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5423287	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5423464	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5423465	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5424597	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5425947	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5426036	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5427045	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5427561	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5427952	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5428389	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5428511	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5428623	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5428662	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5429694	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5430071	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5430401	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5430547	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL5430683	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5431254	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5431377	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5431378	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5431773	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5431909	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5432141	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5432965	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5433431	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5433585	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5434067	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5434140	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5434169	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5434495	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5435033	8	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 11}"	present_in_existing_inventory
+CHEMBL5435225	8	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5435735	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5435775	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5435881	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5435941	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436031	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5436254	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436545	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436634	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5436784	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436840	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436854	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5436965	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5438643	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5438864	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5439200	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5439238	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5439991	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5440481	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5440559	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5440989	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5441026	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL553	17	364	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 327, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 33, ""Data/01-egfr_new_data_2026-10-16/pubchem_ncgc_matched_panel.csv"": 4}"	present_in_existing_inventory
+CHEMBL554	4	217	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 195, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 22}"	present_in_existing_inventory
+CHEMBL5542997	5	13	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5560695	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5563885	5	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5564265	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5569317	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5570627	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5583656	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL558752	3	23	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 23}"	present_in_existing_inventory
+CHEMBL5589636	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5590430	5	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 3}"	present_in_existing_inventory
+CHEMBL5590689	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5590893	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5591124	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5591709	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5591885	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5592873	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5593141	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5593561	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5594833	6	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL5594919	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5595344	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5595805	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5596876	1	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL5597724	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5597916	1	16	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 16}"	present_in_existing_inventory
+CHEMBL5618366	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5618455	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5619066	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5619516	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5619530	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5619592	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5620032	2	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5624606	6	11	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 9, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5630690	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5630852	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5630913	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5631207	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5631574	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5631951	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5633067	6	12	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 11, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL5633759	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL5641539	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5641915	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5}"	present_in_existing_inventory
+CHEMBL5646609	3	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 5, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL5646626	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL56543	1	8	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 8}"	present_in_existing_inventory
+CHEMBL566757	4	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL56802	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL5686994	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5687008	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5687030	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5687032	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5687033	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL5687050	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL572878	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL572881	3	32	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 8}"	present_in_existing_inventory
+CHEMBL573339	3	28	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 28}"	present_in_existing_inventory
+CHEMBL5740720	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5743634	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL574738	3	34	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 22, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 12}"	present_in_existing_inventory
+CHEMBL576982	3	31	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 31}"	present_in_existing_inventory
+CHEMBL5774126	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5778626	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5790724	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5808781	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5825778	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5827952	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5831458	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5855803	1	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL5874668	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5883280	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5922838	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5950803	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5951245	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5956184	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5962943	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL5990479	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL601719	1	31	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 31}"	present_in_existing_inventory
+CHEMBL603469	11	31	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 19, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 12}"	present_in_existing_inventory
+CHEMBL6041040	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL6042815	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL6043071	1	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL6047706	2	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6}"	present_in_existing_inventory
+CHEMBL607707	3	41	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 36, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 5}"	present_in_existing_inventory
+CHEMBL6078330	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6078432	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6078446	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6078531	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6083000	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6083124	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL608533	6	47	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 30, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 17}"	present_in_existing_inventory
+CHEMBL6091957	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6091992	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6092020	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6101817	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6102249	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6102371	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6102389	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6102399	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6102514	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6102656	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6102692	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6103122	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6103231	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6103287	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6108977	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6109194	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6120309	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6120341	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6120517	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6120788	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6133223	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6134098	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6134123	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6134747	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6141553	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6141567	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6141640	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6142125	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6142306	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6142419	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6142537	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6142591	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6142840	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6142905	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6143095	1	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4}"	present_in_existing_inventory
+CHEMBL6144787	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6144799	4	6	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 4, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL6145212	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6145857	3	5	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 2}"	present_in_existing_inventory
+CHEMBL6146199	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL6146381	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6147282	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6147882	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6147901	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6148149	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6148402	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6149219	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6149390	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6149770	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6149778	2	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6150231	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6151501	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6152563	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6152780	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL6159859	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6160197	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6160226	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6161376	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6161385	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6161666	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6162078	8	10	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 6, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 4}"	present_in_existing_inventory
+CHEMBL6162116	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6162316	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6162368	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6162629	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6164475	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6164847	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6165382	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6168400	3	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL6169318	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6171197	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL6171608	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6172228	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6173823	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6173924	1	2	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 2}"	present_in_existing_inventory
+CHEMBL6174044	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6175072	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory
+CHEMBL6190423	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6190638	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6191345	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6191781	2	4	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 1}"	present_in_existing_inventory
+CHEMBL6192271	2	3	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 3}"	present_in_existing_inventory
+CHEMBL76904	1	7	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 7}"	present_in_existing_inventory
+CHEMBL91829	3	24	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 24}"	present_in_existing_inventory
+CHEMBL939	24	500	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 450, ""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_wt_mutant_pairs_v3c.csv"": 46, ""Data/01-egfr_new_data_2026-10-16/pubchem_ncgc_matched_panel.csv"": 4}"	present_in_existing_inventory
+CHEMBL941	3	33	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 33}"	present_in_existing_inventory
+CHEMBL97771	1	1	"{""Data/00-egfr_capstone_data_package_v2/egfr_chembl37_labeled.csv.gz"": 1}"	present_in_existing_inventory

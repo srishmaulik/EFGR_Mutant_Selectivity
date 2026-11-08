@@ -1,0 +1,36 @@
+# EGFR missing-class ChEMBL acquisition - README (2026-10-30)
+
+## What this is
+Acquisition RESULTS for the under-covered mutation classes, harvested from ChEMBL's API on 2026-10-30. This is raw source-traceable data with flags, NOT a training-ready dataset and NOT the completed ATP/Km mechanistic core. Nothing here has been merged into the package.
+
+## Files
+0. kinetic_anchors.tsv - 44 rows. NOTE ON ROW SEMANTICS: rows mix enzyme kinetic parameters, inhibitor binding constants, and assay-condition records; the row_context column labels each (kinetic parameter vs assay condition, potency assay vs mechanism experiment, and whether the inhibitor is a control compound rather than a study test compound). These are source anchors, not 44 independent training examples. every numeric Km(ATP)/Km(peptide)/kcat/Kd/Ki value read verbatim from Carey 2006 Table 1, Yun 2007 Tables 2-3, and Yun 2008 Tables 1-2, plus assay ATP conditions from the Chang 2012 SI, pteridinone 2013 SI, Jang 2017 methods, and AST1306 main text + Text S1, with assay method and per-experiment conditions. This is the ATP/Km mechanistic anchor layer the ChEMBL harvest cannot supply.
+1. final_activities.tsv - 2,899 deduped EGFR potency rows (2,546 IC50, 203 Kd, 150 Ki), 85 documents, 1,004 unique compounds.
+   Columns: document/assay/molecule ChEMBL IDs + pref name; standard_type, standard_relation (censoring: 393 '>', 67 '<', 4 '<=', 4 '>=', rest '=' or blank), standard_value, standard_units (2,842 rows nM, 57 rows MISSING units - units are raw, not normalized); pchembl_value; data_validity_comment; genotype_mentions (regex from assay description; 'unspecified' kept where description names no mutant and no wild-type - target lookup does NOT disambiguate because mutant and WT assays both map to CHEMBL203); atp_condition_in_desc (only 47 rows state ATP in the description - ChEMBL text is not a reliable ATP source; conditions live in paper SIs); doc_has_wt_stated_row (document-level presence only, NOT a pairing claim); package_inventory_status ('in_known_package_docs' = 640 rows in the 15 package doc IDs visible in the reports; all others 'not seen in available package inventory (inventory incomplete)' - NOT claimed definitively new); assay_target_chembl_id (filled for the 73 unspecified-genotype assays); assay_method_flag (337 rows: KINOMEscan/DiscoverX competition-binding where IC50 is binding-derived not catalytic, Kd binding measurements, and 'binding'-described assays).
+2. matched_pairs.tsv - 917 WT-mutant pair CANDIDATES (378 unique compounds, 42 docs). Rule: same molecule + same document + mutant-annotated enzyme assay + WT-stated enzyme assay + same standard_type. Per arm: assay ID, relation, value, units, validity, ATP string, method flag. conditions_comparability is 'unverified' on every row - same doc and endpoint type only; assay format, ATP, and peptide conditions are NOT confirmed comparable. 245 pairs have at least one censored arm; 34 lack units on an arm; 59 have a method-flagged arm. No selectivity ratios computed; none should be computed from censored arms.
+3. excluded_nontarget.tsv - 106 rows excluded during QC (a 'VEGFR' substring bug had leaked VEGFR2 counter-screen rows into the harvest; preserved here for audit).
+3b. chang2012_si.pdf / pteridinone2013_si.pdf / macrocycle2022_si.pdf - the actual retrieved Supporting Information PDFs (evidence for the recovered assay conditions).
+4. literature_notes.md - reader-facing source notes in two groups: (A) the five package-flagged documents with per-document recovery status, (B) the three kinetic-anchor papers (Carey 2006, Yun 2007, Yun 2008) with exact quoted values and table references, plus the Zhang 2013 genotype-label discrepancy. Lists the items whose full text was not available on the routes used, each with URL and the specific missing evidence.
+5. Mechanism-evidence summary - inside literature_notes.md group A: Jang 2017 (CHEMBL4382192) series intent + lead 7c mechanism confirmed from full text (reversible ATP-competitive at ALK; irreversible covalent at EGFR T790M via meta-acrylamide bonding Cys797) - series/lead-level only, NOT per-compound confirmation for all 12 package rows (4 of 12 structures acrylamide-verified; per-compound washout/SI data unextracted). AST1306 (CHEMBL5661981) irreversibility confirmed at full-text level by the dilution method.
+
+## Overlap with the existing package
+Only the 15 document IDs visible in the supplied reports were used for dedup. 640 of 2,899 rows fall in those docs (largely re-harvest of already-known C797S/T790M content). The remaining rows cannot be called new until the full package document inventory is checked.
+
+## Coverage by genotype bin (disjoint bins; each row assigned to the first matching bin, precedence C797S > T790M > ex20ins > G719X > L861Q > L858R > Ex19del > WT-stated > unspecified)
+- C797S-containing (any combo): 914 rows - the strongest acquisition.
+- T790M-containing (no C797S): 551 rows.
+- WT-stated only: 524 rows (these are the wild-type arms that anchor the matched pairs).
+- L858R only: 277 rows. L861Q: 102 rows. G719X (G719S/G719C): 96 rows. Exon20 insertion: 41 rows (patent CHEMBL5729120, two insertion variants, enzyme IC50; that doc also has kon/k_off covalent-kinetic rows not extracted). Ex19del only: 1 row. Unspecified genotype: 393 rows.
+- S768I: no enzyme assay found in this ChEMBL assay-description search (single hit is Ba/F3 cellular). This is absence within my ChEMBL search only, not absolute absence elsewhere.
+- ATP conditions: only 47 rows carry ATP text in the ChEMBL description. True ATP/Km conditions come from the primary papers - see kinetic_anchors.tsv and literature_notes.md (source notes covering the 5 flagged package documents plus the 3 kinetic-anchor papers).
+
+## Actual pending source gaps
+1. Full package document inventory (to complete dedup).
+2. Full-text-unavailable items (need a subscription or institutional access route): Chang 2012 main text (per-compound irreversibility claims; its SI conditions already recovered), pteridinone 2013 main text (per-compound irreversibility beyond the title claim; its SI conditions recovered), macrocycle 2022 main text (biochemical assay protocol; its SI holds only KINOMEscan/western data), Zhang 2013 main-text table (final closure of the L858M/L858R typo question; abstract + keywords already say L858R). URLs in literature_notes.md. All other targeted items, including Jang 2017 methods and AST1306 Text S1, are recovered.
+4. kon/k_off covalent kinetic extraction (patent CHEMBL5729120 and likely others) - identified but not extracted.
+5. Single-dose % inhibition screen assays (PKIS/ProQinase panels) cataloged but deliberately not extracted into the potency file.
+6. S768I: still no enzyme-assay source located anywhere in scope.
+
+## QC notes
+- Rows fetched per-document with assay-level filtering; two mega screen documents (CHEMBL1150977, CHEMBL1240346) had their EGFR-enzyme rows recovered per-assay after doc-level paging would have truncated them; their remaining un-fetched rows are non-EGFR-enzyme/off-target rows within those docs (explicitly not claimed complete).
+- Relations/units/validity preserved raw throughout; nothing imputed.
