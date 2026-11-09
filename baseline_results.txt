@@ -1,0 +1,5 @@
+Average training delta score: 0.4560374149659864
+Validation mean absolute error: 1.0184399252658811
+Validation root mean squared error: 1.1926500373474185
+Predictor: training mean; target: delta_pchembl
+Split counts: train=1176, val=71, test=70; test not evaluated
