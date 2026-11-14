@@ -1,0 +1,36 @@
+family,genotype,claimed_label,probe_note
+classical-like,L858R,classical-like,named example in class_definitions.csv
+classical-like,Ex19del,classical-like,named example in class_definitions.csv
+classical-like,E746-A750del,classical-like,"as written in class_definitions.csv (hyphen, not the supplement's underscore spelling)"
+classical-like,A763insFQEA,classical-like,named example in class_definitions.csv
+T790M-like parent,T790M,T790M-like,named example (T790M alone)
+T790M-like parent,L858R/T790M,T790M-like,named example
+T790M-like parent,Ex19del/T790M,T790M-like,named example
+T790M-like-3S,L858R/T790M,T790M-like-3S,named example
+T790M-like-3S,Ex19del/T790M,T790M-like-3S,named example
+T790M-like-3S,T790M,T790M-like-3S,named example
+T790M-like-3R,L858R/T790M/C797S,T790M-like-3R,named example
+T790M-like-3R,T790M L718X,T790M-like-3R,"as written in class_definitions.csv; X is a wildcard, not an exact genotype"
+T790M-like-3R,T790M L792H,T790M-like-3R,"named example ('T790M plus L792H')"
+Ex20ins-L,Ex20ins,Ex20ins-L,coarse project label; class_definitions says do not assign from the coarse label alone
+PACC,G719X,PACC,wildcard as written in class_definitions.csv
+PACC,L747X,PACC,wildcard as written in class_definitions.csv
+PACC,S768I,PACC,named example
+PACC,L792X,PACC,wildcard as written in class_definitions.csv
+PACC,T854I,PACC,named example
+PACC,L718Q,PACC,named example
+PACC,G796S,PACC,named example
+PACC,E709K/G719S,PACC,complex genotype kept intact per class_definitions.csv
+C797S-only (project label),C797S,C797S-only,project label with no paper group; C797S single
+unclassified family,C797S+T790M,,"36 of 75 blank frozen-pair rows; no carried label to grade, catalog membership probed"
+unclassified family,C797S T790M,T790M-like-3R,hypothesis probe only: the REVIEW note's plausible mapping, graded as a claim so a mismatch would surface
+unclassified family,L858M+T790M,,"30 of 75 blank rows; L858M is an unusual string flagged for genotype curation"
+unclassified family,L858M,,"component probe for the L858M+T790M family"
+unclassified family,Ex20ins,,"9 of 75 blank rows; coarse label"
+WT reference,WT,,"WT is a reference arm, not a class; ST4 has no WT row"
+added anchor,L747P,PACC,added probe: class_definitions notes L747P is PACC
+added anchor,L747_K754del-insATSPE,T790M-like-3S,"added probe: as written in class_definitions.csv uncertainty note (del-ins spelling)"
+added anchor,L747_K754 delinsATSPE,T790M-like-3S,added probe: supplement spelling of the same allele
+added anchor,V769_D770ins ASV,Ex20ins-NL,added probe: exact near-loop insertion with subdivision claim
+added anchor,H773dupH,Ex20ins-FL,added probe: exact far-loop insertion with subdivision claim
+added anchor,E746_A750del A647T,classical-like,added probe: genotype printed in ST4 under two classes
