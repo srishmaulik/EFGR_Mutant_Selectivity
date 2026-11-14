@@ -1,0 +1,8 @@
+endpoint_class,source_pool,rows,status
+biochem_ic50_censored,POOL_C,1378,eligible
+biochem_ic50_exact,POOL_A,5408,eligible
+cellular_ic50_exact,POOL_B,1963,eligible
+kd_exact,POOL_E,497,eligible
+ki_exact,POOL_D,415,eligible
+unspecified_ic50_exact,POOL_F,7563,eligible
+pubchem_biochem_ic50_candidate,PUBCHEM,15404,pending

@@ -1,0 +1,5 @@
+fixture,result,detail
+bijection,PASS,"{0: 0, 2: 1, 3: 2}"
+nan_safe_loss,PASS,loss=2.0; Y_times_M_is_nan=True
+torch_loss,SKIPPED,No module named 'torch'
+missing_coverage,PASS,primary val reportable tasks=0 => MISSING_COVERAGE

@@ -1,0 +1,10 @@
+{
+  "algorithm": "RDKit rdFingerprintGenerator.GetMorganGenerator",
+  "chirality": "default False (not specified)",
+  "fpSize": 2048,
+  "preprocessing": "Chem.MolFromSmiles on canonical/isomeric SMILES; no salt stripping/neutralization in verified code",
+  "radius": 2,
+  "rdkit_version": "2026.09.1",
+  "type": "bit fingerprint GetFingerprintAsNumPy",
+  "verified": true
+}

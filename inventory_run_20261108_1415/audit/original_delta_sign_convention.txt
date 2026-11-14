@@ -1,0 +1,1 @@
+UNKNOWN: original delta target columns were not loaded in order to avoid reading protected test targets.

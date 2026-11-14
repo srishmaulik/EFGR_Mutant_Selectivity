@@ -1,0 +1,4 @@
+rescue_class,rows,evidence
+STAY_EXCLUDED_different_single_target,0,none under confirmed CHEMBL203 package provenance
+STAY_EXCLUDED_genuine_panel_measurement,0,none; panel/counter-screen mentions are not treated as row-level panel measurements
+RESCUE_package_EGFR_confirmed,10359,"Data/00-egfr_capstone_data_package_v2/LATEST_MANIFEST.md line 5: egfr_chembl37_labeled.csv.gz (55,115 labeled ChEMBL_37 CHEMBL203 activity rows); FEASIBILITY_REPORT_v5 line 2: full ChEMBL_37 EGFR pull."

@@ -1,0 +1,6 @@
+check,result,detail
+compound_disjoint,PASS,max_splits_per_compound=1
+no_quarantined_rows_split,PASS,quarantine_overlap=0
+no_old_holdout_doc_overlap,PASS,overlap=[]
+no_old_holdout_compound_overlap,PASS,overlap_count=0
+coverage_table_written,PASS,coverage_rows=135 tasks=135 exceptions=1

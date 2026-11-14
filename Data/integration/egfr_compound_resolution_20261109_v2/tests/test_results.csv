@@ -1,0 +1,7 @@
+check,result,detail
+inchikey_matches,PASS,
+source_record_dedup,PASS,rows=41 unique=41
+all_genotype_components_preserved,PASS,
+gi50_not_in_ic50,PASS,
+no_adapter_promotion,PASS,
+protected_hashes_unchanged,PASS,checked=219

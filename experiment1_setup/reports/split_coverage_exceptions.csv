@@ -1,0 +1,2 @@
+task_key,rule,observed,reason
+"MUTANT_CONSTRUCT|1-745,751-1210,T790M,C797S|IC50|unknown",10<=C<30 aim train plus eval,"{'task_key': 'MUTANT_CONSTRUCT|1-745,751-1210,T790M,C797S|IC50|unknown', 'coverage_tier': 'train_plus_eval', 'train_rows': 0, 'train_compounds': 0, 'train_reportable': False, 'val_rows': 10, 'val_compounds': 10, 'val_reportable': True, 'test_rows': 0, 'test_compounds': 0, 'test_reportable': False}",compound-sharing constraints/rare-task locks made greedy coverage infeasible

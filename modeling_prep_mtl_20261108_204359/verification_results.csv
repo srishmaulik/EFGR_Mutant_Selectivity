@@ -1,0 +1,7 @@
+check,result,detail
+primary_status_accounting,PASS,status_sum=71234; measurement_rows=71234
+array_row_alignment,PASS,eligible=31801; row_manifest=31801; X_rows=31801
+task_column_alignment,PASS,"Y=(31801, 136); M=(31801, 136); tasks=136"
+no_training_holdout_overlap,PASS,training_holdout_overlap_rows=0
+unique_training_measurement_keys,PASS,duplicated_training_keys=0
+spot_check_5_training_rows,PASS,chembl37:26749895:IC50:1:ok;bindingdb_patents:742582:IC50:1:ok;bindingdb_patents:794008:IC50:1:ok;bindingdb_patents:1058667:IC50:1:ok;bindingdb_patents:630569:IC50:1:ok
