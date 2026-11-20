@@ -1,0 +1,19 @@
+H3 mapping sensitivity summary
+active_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv
+active_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+reference_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359/measurements_genotype_named.csv
+reference_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+eligible_exact_ic50_rows=9883
+genotypes=18
+differing_genotypes=5
+differing_rows=291
+differing_compounds=262
+differing_documents=31
+
+Differing genotypes:
+     genotype_label   shared_class catalog_raw_class catalog_normalized_class  differs  rows  compounds  documents
+            Ex19del Classical-Like  Other_Unresolved                              True   173        151         18
+        C797S+T790M  T790M-like-3R  Other_Unresolved                              True   108        102          9
+              C797S                       C797S_only               C797S_only     True     4          3          1
+Ex19del+L858R+T790M  T790M-like-3S  Other_Unresolved                              True     4          4          1
+              G719C           PACC  Other_Unresolved                              True     2          2          2

@@ -1,0 +1,25 @@
+H3 pair-quality and independent re-check V2
+Independent side precedence: exact eligible sides win; censored rows ignored when exact exists. Otherwise censored sides are used. If both > and < censored rows exist on a side, pair is SKIP.
+Independent bounds: '>' uses largest IC50 value -> smallest pIC50 upper bound; '<' uses smallest IC50 value -> largest pIC50 lower bound.
+Pairs/documents per class x delta_kind:
+         class                 delta_kind  pairs  documents
+Classical-Like                      EXACT    388         39
+Classical-Like LOWER_BOUND_ON_SELECTIVITY    100         16
+Classical-Like                       SKIP     43         14
+Classical-Like UPPER_BOUND_ON_SELECTIVITY     12          5
+          PACC                      EXACT     16          2
+ T790M-like-3R                      EXACT    298         36
+ T790M-like-3R LOWER_BOUND_ON_SELECTIVITY    108         20
+ T790M-like-3R                       SKIP     35         10
+ T790M-like-3R UPPER_BOUND_ON_SELECTIVITY     33         11
+ T790M-like-3S                      EXACT    954         94
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY    211         40
+ T790M-like-3S                       SKIP     85         29
+ T790M-like-3S UPPER_BOUND_ON_SELECTIVITY     59         21
+Source_db counts behind pair measurement keys: {'chembl37': 4870}
+missing_measurement_keys_count=0 examples=[]
+independent_delta_mismatches=0 independent_delta_kind_mismatches=0 total_mismatches=0
+Mismatch causes:
+none
+Mismatch examples:
+none

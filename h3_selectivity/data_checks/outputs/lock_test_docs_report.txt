@@ -1,0 +1,4 @@
+H3 locked test document snapshot
+This is a snapshot, not a decision; the split was not changed.
+test_documents=89
+snapshot_sha256=b3b62c75eaa4fc69a3f464a9d191ef8ed9029badbf9943929c7b857d88ffd979

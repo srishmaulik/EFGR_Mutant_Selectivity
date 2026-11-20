@@ -1,0 +1,45 @@
+H3 noise-floor report
+Eligible IC50 potency noise
+combos_with_2plus_documents=746
+Document-count distribution: {2: 516, 3: 153, 4: 14, 5: 35, 6: 8, 7: 4, 9: 2, 11: 1, 13: 1, 15: 2, 16: 1, 18: 1, 19: 1, 21: 1, 25: 1, 26: 1, 29: 1, 35: 1, 62: 1, 65: 1}
+overall: range_median=0.238 range_iqr=(0.000,1.000) sd_median=0.157 share_range_gt1=0.126 share_range_gt2=0.048
+: range_median=0.137 range_iqr=(0.137,0.137) sd_median=0.097 share_range_gt1=0.000 share_range_gt2=0.000
+Classical-Like: range_median=0.169 range_iqr=(0.034,0.630) sd_median=0.119 share_range_gt1=0.182 share_range_gt2=0.091
+PACC: range_median=1.098 range_iqr=(0.798,1.398) sd_median=0.727 share_range_gt1=0.500 share_range_gt2=0.000
+T790M-like-3R: range_median=0.000 range_iqr=(0.000,0.345) sd_median=0.000 share_range_gt1=0.140 share_range_gt2=0.047
+T790M-like-3S: range_median=0.349 range_iqr=(0.000,1.000) sd_median=0.241 share_range_gt1=0.091 share_range_gt2=0.024
+WT: range_median=0.015 range_iqr=(0.000,1.216) sd_median=0.009 share_range_gt1=0.284 share_range_gt2=0.176
+same_nonunknown_assay_format=False: n=384 range_median=0.281
+same_nonunknown_assay_format=True: n=362 range_median=0.001
+LODO overall: n_values=2186 MAE=0.447 RMSE=0.704
+LODO class=: n_values=2 MAE=0.137 RMSE=0.137
+LODO class=Classical-Like: n_values=194 MAE=0.467 RMSE=0.767
+LODO class=PACC: n_values=5 MAE=0.846 RMSE=1.100
+LODO class=T790M-like-3R: n_values=296 MAE=0.308 RMSE=0.555
+LODO class=T790M-like-3S: n_values=1390 MAE=0.429 RMSE=0.627
+LODO class=WT: n_values=299 MAE=0.652 RMSE=1.046
+Top 10 potency ranges:
+         class  n_docs    range       sd  same_nonunknown_assay_format                                 key
+ T790M-like-3S      65 6.875061 0.904102                         False (CHEMBL:CHEMBL3353410, L858R+T790M)
+            WT      62 6.301030 1.100300                         False          (CHEMBL:CHEMBL3353410, WT)
+            WT      16 5.203926 1.401668                         False          (CHEMBL:CHEMBL1229592, WT)
+Classical-Like      19 4.832509 1.080370                         False       (CHEMBL:CHEMBL3353410, L858R)
+            WT      35 4.602060 1.028611                         False              (CHEMBL:CHEMBL939, WT)
+ T790M-like-3S      13 4.566344 1.152110                         False (CHEMBL:CHEMBL1229592, L858R+T790M)
+Classical-Like       9 4.531479 1.437400                         False     (CHEMBL:CHEMBL3353410, Ex19del)
+            WT       4 3.236789 1.823861                         False          (CHEMBL:CHEMBL4650319, WT)
+ T790M-like-3S       2 3.224832 2.280300                         False           (CHEMBL:CHEMBL554, T790M)
+            WT      15 3.080912 0.667637                         False          (CHEMBL:CHEMBL3545311, WT)
+Exact delta pIC50 noise
+combos_with_2plus_documents=84
+Document-count distribution: {2: 61, 3: 5, 4: 3, 5: 5, 6: 2, 8: 1, 12: 1, 13: 1, 14: 2, 15: 1, 18: 1, 45: 1}
+overall: range_median=0.254 range_iqr=(0.000,1.238) sd_median=0.180 share_range_gt1=0.274 share_range_gt2=0.107
+Classical-Like: range_median=1.007 range_iqr=(0.252,1.816) sd_median=0.538 share_range_gt1=0.500 share_range_gt2=0.214
+T790M-like-3R: range_median=0.044 range_iqr=(0.000,0.818) sd_median=0.031 share_range_gt1=0.200 share_range_gt2=0.067
+T790M-like-3S: range_median=0.282 range_iqr=(0.000,1.031) sd_median=0.199 share_range_gt1=0.250 share_range_gt2=0.100
+same_nonunknown_assay_format=False: n=33 range_median=1.218
+same_nonunknown_assay_format=True: n=51 range_median=0.001
+LODO overall: n_values=325 MAE=0.503 RMSE=0.754
+LODO class=Classical-Like: n_values=57 MAE=0.665 RMSE=0.917
+LODO class=T790M-like-3R: n_values=98 MAE=0.456 RMSE=0.714
+LODO class=T790M-like-3S: n_values=170 MAE=0.475 RMSE=0.716

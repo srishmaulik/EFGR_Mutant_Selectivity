@@ -1,0 +1,97 @@
+H3 pair-quality and independent re-check
+Independent side precedence: exact eligible sides win; censored rows ignored when exact exists. Otherwise censored sides are used. If both > and < censored rows exist on a side, pair is SKIP.
+Independent bounds: '>' uses largest IC50 value -> smallest pIC50 upper bound; '<' uses smallest IC50 value -> largest pIC50 lower bound.
+Pairs/documents per class x delta_kind:
+         class                 delta_kind  pairs  documents
+Classical-Like                      EXACT    388         39
+Classical-Like LOWER_BOUND_ON_SELECTIVITY    100         16
+Classical-Like                       SKIP     43         14
+Classical-Like UPPER_BOUND_ON_SELECTIVITY     12          5
+          PACC                      EXACT     16          2
+ T790M-like-3R                      EXACT    298         36
+ T790M-like-3R LOWER_BOUND_ON_SELECTIVITY    111         21
+ T790M-like-3R                       SKIP     38         10
+ T790M-like-3R UPPER_BOUND_ON_SELECTIVITY     36         13
+ T790M-like-3S                      EXACT    954         94
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY    217         41
+ T790M-like-3S                       SKIP     91         30
+ T790M-like-3S UPPER_BOUND_ON_SELECTIVITY     61         22
+Source_db counts behind pair measurement keys: {'chembl37': 4928}
+missing_measurement_keys_count=0 examples=[]
+Top assay_format combinations:
+         class                 delta_kind assay_format_mut assay_format_wt  pairs
+ T790M-like-3S                      EXACT      biochemical     biochemical    458
+ T790M-like-3S                      EXACT         cellular        cellular    261
+ T790M-like-3R                      EXACT      biochemical     biochemical    227
+Classical-Like                      EXACT      biochemical     biochemical    169
+ T790M-like-3S                      EXACT          unknown         unknown    153
+Classical-Like                      EXACT         cellular        cellular    151
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY      biochemical     biochemical     93
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY         cellular        cellular     87
+ T790M-like-3R LOWER_BOUND_ON_SELECTIVITY      biochemical     biochemical     70
+Classical-Like                      EXACT          unknown         unknown     54
+Classical-Like LOWER_BOUND_ON_SELECTIVITY      biochemical     biochemical     50
+Classical-Like LOWER_BOUND_ON_SELECTIVITY         cellular        cellular     47
+ T790M-like-3S                       SKIP      biochemical     biochemical     46
+ T790M-like-3S                      EXACT         cellular     biochemical     37
+ T790M-like-3S UPPER_BOUND_ON_SELECTIVITY      biochemical     biochemical     33
+ T790M-like-3R                      EXACT         cellular        cellular     31
+ T790M-like-3S                      EXACT          unknown     biochemical     29
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY          unknown         unknown     26
+ T790M-like-3S                       SKIP         cellular        cellular     23
+ T790M-like-3R UPPER_BOUND_ON_SELECTIVITY      biochemical     biochemical     21
+... 46 more rows
+Pairs per document by class:
+         class  median  max  documents
+Classical-Like    10.0   52         41
+          PACC     8.0   14          2
+ T790M-like-3R    12.0   47         36
+ T790M-like-3S    10.0   45        101
+Top 5 exact documents per class:
+         class  document_key  pairs
+Classical-Like CHEMBL2434822     26
+Classical-Like CHEMBL3217539     26
+Classical-Like CHEMBL4038351     23
+Classical-Like CHEMBL3351341     20
+Classical-Like CHEMBL4049460     20
+          PACC CHEMBL5257147     14
+          PACC CHEMBL5113538      2
+ T790M-like-3R CHEMBL5154883     21
+ T790M-like-3R CHEMBL6087440     21
+ T790M-like-3R CHEMBL5356962     20
+ T790M-like-3R CHEMBL6127025     19
+ T790M-like-3R CHEMBL6127132     16
+ T790M-like-3S CHEMBL5380802     45
+ T790M-like-3S CHEMBL3233010     31
+ T790M-like-3S CHEMBL4382192     30
+ T790M-like-3S CHEMBL2434822     26
+ T790M-like-3S CHEMBL5260822     26
+No-split documents=['CHEMBL3286125', 'CHEMBL3739296']
+resolved_compound_id  document_key         class delta_kind
+CHEMBL:CHEMBL3288526 CHEMBL3286125 T790M-like-3S       SKIP
+CHEMBL:CHEMBL3739732 CHEMBL3739296 T790M-like-3S       SKIP
+CHEMBL:CHEMBL3740487 CHEMBL3739296 T790M-like-3S       SKIP
+CHEMBL:CHEMBL3740721 CHEMBL3739296 T790M-like-3S       SKIP
+independent_delta_mismatches=29 independent_delta_kind_mismatches=23
+Mismatch examples:
+resolved_compound_id  document_key     mutant_genotype                 delta_kind     independent_delta_kind     delta  independent_delta
+CHEMBL:CHEMBL5199122 CHEMBL5154643               L858R LOWER_BOUND_ON_SELECTIVITY LOWER_BOUND_ON_SELECTIVITY  1.353872           2.154902
+CHEMBL:CHEMBL4443413 CHEMBL4373695   C797S+L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY  0.000000           1.087778
+CHEMBL:CHEMBL4446258 CHEMBL4373695   C797S+L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY  0.000000           1.186419
+CHEMBL:CHEMBL4459978 CHEMBL4373695   C797S+L858R+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  0.921260           0.148633
+CHEMBL:CHEMBL4474196 CHEMBL4373695   C797S+L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY  0.000000           1.560667
+CHEMBL:CHEMBL5199122 CHEMBL5154643   C797S+L858R+T790M                       SKIP                       SKIP  0.801030           1.602060
+CHEMBL:CHEMBL3353410 CHEMBL5370655   C797S+L858R+T790M UPPER_BOUND_ON_SELECTIVITY                      EXACT -2.609065          -0.274646
+CHEMBL:CHEMBL5641915 CHEMBL5634119 C797S+Ex19del+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  3.026970           2.149186
+CHEMBL:CHEMBL5641915 CHEMBL5634119   C797S+L858R+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  2.896196           2.018412
+CHEMBL:CHEMBL3353410 CHEMBL6109044 C797S+Ex19del+T790M UPPER_BOUND_ON_SELECTIVITY                      EXACT -1.276421          -1.529517
+CHEMBL:CHEMBL3353410 CHEMBL6109044   C797S+L858R+T790M UPPER_BOUND_ON_SELECTIVITY                      EXACT -1.276421          -1.570887
+CHEMBL:CHEMBL3545308 CHEMBL3785051         L858R+T790M LOWER_BOUND_ON_SELECTIVITY LOWER_BOUND_ON_SELECTIVITY  1.508638           1.844196
+CHEMBL:CHEMBL3901943 CHEMBL3860038         L858R+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  3.335458           1.784284
+CHEMBL:CHEMBL3953221 CHEMBL3860038         L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY -0.698970           2.890470
+CHEMBL:CHEMBL3953921 CHEMBL3860038         L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY -0.698970           2.653137
+CHEMBL:CHEMBL3959632 CHEMBL3860038         L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY -0.698970           2.634125
+CHEMBL:CHEMBL3966111 CHEMBL3860038         L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY -0.698970           1.790435
+CHEMBL:CHEMBL3973973 CHEMBL3860038         L858R+T790M                       SKIP LOWER_BOUND_ON_SELECTIVITY -0.698970           1.805063
+CHEMBL:CHEMBL3353410 CHEMBL4118234         L858R+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  0.127636          -0.252575
+CHEMBL:CHEMBL4226702 CHEMBL4219138         L858R+T790M LOWER_BOUND_ON_SELECTIVITY                      EXACT  2.242726           0.594909

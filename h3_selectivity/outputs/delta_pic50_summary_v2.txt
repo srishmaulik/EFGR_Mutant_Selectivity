@@ -1,0 +1,35 @@
+H3 delta pIC50 summary
+active_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv
+active_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+reference_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359/measurements_genotype_named.csv
+reference_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+pairs_total=2342
+documents_any_delta_kind=122
+wt_GT_exact_mut_pairs=408
+wt_GT_exact_mut_share=0.1742
+usable_exact_pairs=1656
+usable_bound_pairs=523
+multi_assay_pairs=108
+
+Counts per class x delta_kind:
+         class                 delta_kind  pairs    share
+Classical-Like                      EXACT    388 0.714549
+Classical-Like LOWER_BOUND_ON_SELECTIVITY    100 0.184162
+Classical-Like                       SKIP     43 0.079190
+Classical-Like UPPER_BOUND_ON_SELECTIVITY     12 0.022099
+          PACC                      EXACT     16 1.000000
+ T790M-like-3R                      EXACT    298 0.628692
+ T790M-like-3R LOWER_BOUND_ON_SELECTIVITY    108 0.227848
+ T790M-like-3R                       SKIP     35 0.073840
+ T790M-like-3R UPPER_BOUND_ON_SELECTIVITY     33 0.069620
+ T790M-like-3S                      EXACT    954 0.728801
+ T790M-like-3S LOWER_BOUND_ON_SELECTIVITY    211 0.161192
+ T790M-like-3S                       SKIP     85 0.064935
+ T790M-like-3S UPPER_BOUND_ON_SELECTIVITY     59 0.045073
+
+Multi-assay counts per class:
+         class  multi_assay_pairs
+Classical-Like                 16
+          PACC                  2
+ T790M-like-3R                 32
+ T790M-like-3S                 58
