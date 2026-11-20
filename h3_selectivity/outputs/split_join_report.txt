@@ -1,0 +1,28 @@
+H3 split join report
+split_file=/Users/srishmaulik/EFGR_Mutant_Selectivity/h1_real_data/split_assignments.csv
+split_rows=349
+split_documents=349
+pairs_total=2365
+documents_total=122
+missing_split_pairs=4
+missing_split_documents=2
+missing_split_examples=['CHEMBL3286125', 'CHEMBL3739296']
+
+Pairs and documents per class x split:
+         class split  pairs  documents
+Classical-Like  test     63          7
+Classical-Like train    455         28
+Classical-Like   val     25          6
+          PACC train     16          2
+ T790M-like-3R  test     92          8
+ T790M-like-3R train    314         20
+ T790M-like-3R   val     77          8
+ T790M-like-3S  test    156         18
+ T790M-like-3S train    916         51
+ T790M-like-3S   val    247         30
+ T790M-like-3S   NaN      4          2
+
+Classes with zero paired documents in validation or test:
+class missing_split
+ PACC           val
+ PACC          test

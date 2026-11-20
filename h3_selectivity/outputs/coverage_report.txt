@@ -1,0 +1,68 @@
+H3 coverage report
+active_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv
+active_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+reference_measurements=/Users/srishmaulik/EFGR_Mutant_Selectivity/modeling_prep_mtl_20261108_204359/measurements_genotype_named.csv
+reference_sha256=f0b075c2c52d6f03f0662e2f722eb4b07e38a11bc174e2282cc7dbc5760663a6
+measurement_shape=28386 rows x 47 columns
+eligible_total=10906
+eligible_by_endpoint={'IC50': 10386, 'EC50': 235, 'KI': 165, 'KD': 120}
+eligible_ic50_drop_ambiguous=9883
+eligible_ic50_documents=326
+eligible_ic50_compounds=4618
+split_file=/Users/srishmaulik/EFGR_Mutant_Selectivity/h1_real_data/split_assignments.csv
+split_rows=349
+split_documents=349
+split_filter_note=README says h1_real_data/ is the document-grouped train/val/test split built on the active dataset.
+eligible_ic50_documents_missing_split=0
+missing_split_examples=[]
+
+Definition A: documents with both WT and any mutant eligible exact IC50 rows.
+definition_A_documents=118
+Definition B: documents with WT and class-mapped mutant EXACT delta triples.
+definition_B_documents=115
+Definition C: documents with at least one class-mapped pair of ANY delta_kind.
+definition_C_documents_any_delta_kind=122
+
+Rows/compounds/documents by class:
+         class  rows  compounds  documents  genotypes
+ T790M-like-3S  3846       2296        212          4
+            WT  2015       1611        160          1
+ T790M-like-3R  1653       1237         70          3
+Classical-Like  1316       1065        102          3
+          PACC   767        638         11          4
+                 286        175          5          3
+
+Rows/compounds/documents by genotype:
+     genotype_label          class  rows  compounds  documents
+        L858R+T790M  T790M-like-3S  3463       2144        183
+                 WT             WT  2015       1611        160
+  C797S+L858R+T790M  T790M-like-3R  1407       1167         67
+              L858R Classical-Like  1127        957         92
+        C797S+L858R           PACC   709        582          8
+              T790M  T790M-like-3S   296        222         55
+            Ex20ins                  272        172          4
+            Ex19del Classical-Like   173        151         18
+C797S+Ex19del+T790M  T790M-like-3R   138         98         15
+        C797S+T790M  T790M-like-3R   108        102          9
+      Ex19del+T790M  T790M-like-3S    83         80         11
+              S768I           PACC    55         55          1
+              L861Q Classical-Like    16         16          4
+      Ex20ins+T790M                   10         10          1
+Ex19del+L858R+T790M  T790M-like-3S     4          4          1
+              C797S                    4          3          1
+              G719C           PACC     2          2          2
+              G719S           PACC     1          1          1
+
+EXACT triple coverage by class:
+         class  triples  compounds  documents  genotypes
+ T790M-like-3S      954        759         94          3
+Classical-Like      388        311         39          3
+ T790M-like-3R      298        170         36          3
+          PACC       16         16          2          1
+
+Any-delta-kind pair coverage by class:
+         class  pairs_any_kind  documents_any_kind
+ T790M-like-3S            1323                 101
+Classical-Like             543                  41
+ T790M-like-3R             483                  36
+          PACC              16                   2

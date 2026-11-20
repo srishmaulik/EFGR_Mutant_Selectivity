@@ -1,0 +1,38 @@
+H3 delta pIC50 v1 vs v2 comparison
+v1_pairs=2365
+v2_pairs=2342
+only_v1=0
+only_v2=0
+changed_delta=191
+changed_kind=23
+
+Changes by class/cause:
+      class_v2                  cause  rows
+Classical-Like          delta_changed    44
+ T790M-like-3R delta_and_kind_changed     9
+ T790M-like-3R          delta_changed    35
+ T790M-like-3S delta_and_kind_changed    14
+ T790M-like-3S          delta_changed    89
+
+Examples:
+resolved_compound_id  document_key     mutant_genotype       class_v1       class_v2              delta_kind_v1 delta_kind_v2  delta_v1  delta_v2                  cause
+CHEMBL:CHEMBL2347974 CHEMBL2346524               L858R Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL2408827 CHEMBL2407010               L858R Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3133900 CHEMBL3132827         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  1.477121       NaN          delta_changed
+CHEMBL:CHEMBL3218347 CHEMBL3217690         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP -3.698970       NaN          delta_changed
+CHEMBL:CHEMBL3219126 CHEMBL3217539               L858R Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3219126 CHEMBL3217539         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3219126 CHEMBL3217539               L861Q Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3219126 CHEMBL3217539               T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3233756 CHEMBL3233010         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3233757 CHEMBL3233010         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3233758 CHEMBL3233010         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3233760 CHEMBL3233010         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3288526 CHEMBL3286125         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3353410 CHEMBL4049460               L858R Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3353410 CHEMBL4049460         L858R+T790M  T790M-like-3S  T790M-like-3S                       SKIP          SKIP  0.000000       NaN          delta_changed
+CHEMBL:CHEMBL3353410 CHEMBL4118234         L858R+T790M  T790M-like-3S  T790M-like-3S LOWER_BOUND_ON_SELECTIVITY         EXACT  0.127636 -0.252575 delta_and_kind_changed
+CHEMBL:CHEMBL3353410 CHEMBL5370655   C797S+L858R+T790M  T790M-like-3R  T790M-like-3R UPPER_BOUND_ON_SELECTIVITY         EXACT -2.609065 -0.274646 delta_and_kind_changed
+CHEMBL:CHEMBL3353410 CHEMBL6109044 C797S+Ex19del+T790M  T790M-like-3R  T790M-like-3R UPPER_BOUND_ON_SELECTIVITY         EXACT -1.276421 -1.529517 delta_and_kind_changed
+CHEMBL:CHEMBL3353410 CHEMBL6109044   C797S+L858R+T790M  T790M-like-3R  T790M-like-3R UPPER_BOUND_ON_SELECTIVITY         EXACT -1.276421 -1.570887 delta_and_kind_changed
+CHEMBL:CHEMBL3425659 CHEMBL3425413               L858R Classical-Like Classical-Like                       SKIP          SKIP  0.000000       NaN          delta_changed

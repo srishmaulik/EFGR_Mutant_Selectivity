@@ -1,0 +1,112 @@
+H3 split and compound-leakage checks
+Expected-number checks (mismatches are reported, not fixed):
+  eligible_ic50_rows: got=9883 expected=9883 status=OK
+  eligible_ic50_docs: got=326 expected=326 status=OK
+  eligible_ic50_compounds: got=4618 expected=4618 status=OK
+  split_docs: got=349 expected=349 status=OK
+  pairs: got=2365 expected=2365 status=OK
+  pair_docs: got=122 expected=122 status=OK
+  exclusion_flags_true_in_ELIGIBLE_IC50={'quarantine_hit': 0, 'holdout_doc_overlap': 0, 'holdout_compound_overlap': 0}
+split_document_key_unique=True
+
+ELIGIBLE_IC50 rows/docs per split:
+split  rows  compounds  documents
+ test  1014        588         81
+train  7808       3719        160
+  val  1061        582         85
+
+Class potency view per split:
+split          class  rows  compounds  documents
+ test Classical-Like   136        117         28
+ test  T790M-like-3R   191        134         20
+ test  T790M-like-3S   363        279         45
+ test             WT   324        282         36
+train                  282        172          4
+train Classical-Like  1058        880         54
+train           PACC   754        628          8
+train  T790M-like-3R  1333       1060         36
+train  T790M-like-3S  3081       1906        112
+train             WT  1300       1029         76
+  val                    4          3          1
+  val Classical-Like   122         92         20
+  val           PACC    13         11          3
+  val  T790M-like-3R   129         93         14
+  val  T790M-like-3S   402        311         55
+  val             WT   391        345         48
+
+Genotypes with zero val or test documents:
+     genotype_label  test  train  val
+              C797S     0      0    1
+        C797S+L858R     0      7    1
+        C797S+T790M     4      5    0
+Ex19del+L858R+T790M     1      0    0
+            Ex20ins     0      4    0
+      Ex20ins+T790M     0      1    0
+              G719C     0      0    2
+              G719S     0      0    1
+              S768I     0      1    0
+
+PACC docs/rows/source_db by split:
+split         source_db  rows  docs
+train bindingdb_patents   713     6
+train          chembl37    41     2
+  val bindingdb_patents    12     2
+  val          chembl37     1     1
+
+Top 5 documents by rows per split:
+split=test
+ document_key  rows  share_of_split
+CHEMBL5725704    39        0.038462
+CHEMBL2346524    39        0.038462
+CHEMBL3351667    39        0.038462
+CHEMBL6109044    38        0.037475
+CHEMBL6127025    35        0.034517
+split=train
+    document_key  rows  share_of_split
+10.7270/Q28D022Z   530        0.067879
+10.7270/Q2HQ44N6   484        0.061988
+10.7270/Q2GF108D   221        0.028304
+10.7270/Q2NS0Z1G   207        0.026511
+   CHEMBL5727085   187        0.023950
+split=val
+    document_key  rows  share_of_split
+   CHEMBL5096223    40        0.037700
+   CHEMBL3739350    39        0.036758
+10.7270/Q2765JH3    39        0.036758
+   CHEMBL5214888    36        0.033930
+   CHEMBL4382243    34        0.032045
+Eligible IC50 documents missing split count=0 examples=[]
+
+Compound leakage overall:
+                 key split  compounds  also_in_train    share  rows_affected
+resolved_compound_id   val        582            134 0.230241            352
+resolved_compound_id  test        588            119 0.202381            313
+          inchikey14   val        575            134 0.233043            358
+          inchikey14  test        560            120 0.214286            320
+Pair compounds appearing in train through different document, per class:
+         class  pairs  documents  compounds
+Classical-Like     22         11         12
+ T790M-like-3R     57         15         29
+ T790M-like-3S     84         44         30
+Pair leakage examples:
+resolved_compound_id  document_key mutant_genotype          class delta_kind
+    CHEMBL:CHEMBL939 CHEMBL2346524           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL1229592 CHEMBL2407010           L858R Classical-Like      EXACT
+    CHEMBL:CHEMBL939 CHEMBL2407010           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3608429 CHEMBL3608213         Ex19del Classical-Like      EXACT
+CHEMBL:CHEMBL3608429 CHEMBL3608213           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3608432 CHEMBL3608213         Ex19del Classical-Like      EXACT
+    CHEMBL:CHEMBL939 CHEMBL3739356           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3353410 CHEMBL4118234           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL4517633 CHEMBL4622931         Ex19del Classical-Like      EXACT
+CHEMBL:CHEMBL4517633 CHEMBL4622931           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL4642574 CHEMBL4622931         Ex19del Classical-Like      EXACT
+CHEMBL:CHEMBL4642574 CHEMBL4622931           L858R Classical-Like      EXACT
+    CHEMBL:CHEMBL554 CHEMBL4622931           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3545311 CHEMBL5113388         Ex19del Classical-Like      EXACT
+CHEMBL:CHEMBL3545311 CHEMBL5113388           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3353410 CHEMBL5154643           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL4098072 CHEMBL5154643           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3545154 CHEMBL5252585           L858R Classical-Like      EXACT
+CHEMBL:CHEMBL3353410 CHEMBL5257101         Ex19del Classical-Like      EXACT
+  CHEMBL:CHEMBL31965 CHEMBL5647683           L858R Classical-Like      EXACT
