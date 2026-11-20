@@ -1,0 +1,44 @@
+{
+  "A2_class_aware_within_doc": {
+    "n": 1090,
+    "mse": 1.2698798048347801,
+    "mae": 0.9229837469162968
+  },
+  "B_per_genotype_ridge_unchanged": {
+    "n": 1086,
+    "mse": 1.4816283183482712,
+    "mae": 0.9356433957843829
+  },
+  "C2_random_grouping_within_doc": {
+    "n": 1090,
+    "mse": 1.2546366706777214,
+    "mae": 0.9194147286181595
+  },
+  "D2_no_class_within_doc": {
+    "n": 1090,
+    "mse": 1.2529536184915466,
+    "mae": 0.9203688775235981
+  },
+  "alphas_chosen": {
+    "A2": 1000.0,
+    "C2": 1000.0,
+    "D2": 1000.0
+  },
+  "class_coefficients_real_mapping": {
+    "WT": -0.20127517981870224,
+    "Classical-Like": 0.016312389090191802,
+    "T790M-like-3S": 0.07850297717315709,
+    "T790M-like-3R": 0.04553117900008911,
+    "PACC": -0.03031835594493308,
+    "Unclassed": 0.03560266676035118
+  },
+  "class_coefficients_random_mapping": {
+    "WT": 0.03850141584041377,
+    "Classical-Like": 0.0018668805344027907,
+    "T790M-like-3S": -0.17783014433087257,
+    "T790M-like-3R": -0.0030306855069348335,
+    "PACC": 0.0845800642276124,
+    "Unclassed": 0.0
+  },
+  "note": "Same comparison as h1_comparison_results.json, but trained on y with each training document's own mean subtracted first (removes paper-to-paper assay-offset noise from the training signal). Evaluated on raw pIC50 via train_grand_mean + fitted_slopes @ features, since a new test document's own offset is genuinely unknown at prediction time. Compare class_coefficients_real_mapping (should show biologically sensible spread -- WT lowest, resistance classes highest) against class_coefficients_random_mapping (should be near-flat/noise) to see whether the real class labels are doing real work once assay noise is controlled for."
+}

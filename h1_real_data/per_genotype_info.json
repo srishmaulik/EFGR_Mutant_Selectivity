@@ -1,0 +1,129 @@
+{
+  "AMBIGUOUS_PANEL": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 503,
+    "n_val": 0,
+    "n_test": 0
+  },
+  "C797S": {
+    "status": "too_few_train_rows",
+    "n_train": 0
+  },
+  "C797S+Ex19del+T790M": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 90,
+    "n_val": 23,
+    "n_test": 25
+  },
+  "C797S+L858R": {
+    "status": "ok",
+    "alpha": 100.0,
+    "n_train": 699,
+    "n_val": 10,
+    "n_test": 0
+  },
+  "C797S+L858R+T790M": {
+    "status": "ok",
+    "alpha": 30.0,
+    "n_train": 1161,
+    "n_val": 108,
+    "n_test": 149
+  },
+  "C797S+T790M": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 82,
+    "n_val": 0,
+    "n_test": 26
+  },
+  "Ex19del": {
+    "status": "ok",
+    "alpha": 30.0,
+    "n_train": 209,
+    "n_val": 15,
+    "n_test": 9
+  },
+  "Ex19del+L858R+T790M": {
+    "status": "too_few_train_rows",
+    "n_train": 0
+  },
+  "Ex19del+T790M": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 83,
+    "n_val": 12,
+    "n_test": 7
+  },
+  "Ex20ins": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 272,
+    "n_val": 0,
+    "n_test": 0
+  },
+  "Ex20ins+T790M": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 10,
+    "n_val": 0,
+    "n_test": 0
+  },
+  "G719C": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 10,
+    "n_val": 2,
+    "n_test": 4
+  },
+  "G719S": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 6,
+    "n_val": 1,
+    "n_test": 0
+  },
+  "L858R": {
+    "status": "ok",
+    "alpha": 30.0,
+    "n_train": 952,
+    "n_val": 109,
+    "n_test": 138
+  },
+  "L858R+T790M": {
+    "status": "ok",
+    "alpha": 100.0,
+    "n_train": 3025,
+    "n_val": 329,
+    "n_test": 315
+  },
+  "L861Q": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 20,
+    "n_val": 1,
+    "n_test": 1
+  },
+  "S768I": {
+    "status": "ok",
+    "alpha": 1.0,
+    "n_train": 55,
+    "n_val": 0,
+    "n_test": 0
+  },
+  "T790M": {
+    "status": "ok",
+    "alpha": 10.0,
+    "n_train": 170,
+    "n_val": 73,
+    "n_test": 64
+  },
+  "WT": {
+    "status": "ok",
+    "alpha": 300.0,
+    "n_train": 1378,
+    "n_val": 404,
+    "n_test": 348
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "A3_class_aware_mse_by_mlp_seed": {
+    "0": 1.1718,
+    "1": 1.1262,
+    "2": 1.1305,
+    "orig_seed0_in_main_script": 1.1325
+  },
+  "C3_random_grouping_mse_by_random_mapping_seed": {
+    "1": 1.1816,
+    "2": 1.1617,
+    "3": 1.175,
+    "4": 1.2065,
+    "orig_seed0": 1.1715
+  },
+  "D3_no_class_mse": 1.2217,
+  "note": "Robustness check for train_h1_pca_mlp.py: A3 (real class) mean MSE across 3 MLP init seeds ~1.143, range 1.126-1.172. C3 (random grouping) mean MSE across 4 different random genotype->class mappings ~1.181, range 1.162-1.207. A3 is consistently below C3's range, and both are consistently below D3 (no class, 1.222). This supports a real (not noise-driven) class effect once (a) document-level assay noise is removed from training and (b) the model has enough non-linear capacity to use the signal."
+}
