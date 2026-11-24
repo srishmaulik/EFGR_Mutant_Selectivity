@@ -1,19 +1,39 @@
 {
-  "A3_class_aware_pca_mlp": {
-    "n": 1090,
-    "mse": 1.132475806025992,
-    "mae": 0.8680289557619725
+  "split_file": "row_splits_leakage_aware.csv",
+  "A_class_aware_pca_mlp_assay": {
+    "mse_mean": 1.3687243446412305,
+    "mse_std": 0.012940395588929844,
+    "mse_min": 1.3488405876244485,
+    "mse_max": 1.381991209928479,
+    "mae_mean": 0.9397927054023066,
+    "mae_std": 0.0032043115347335834,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "pca_explained_var": 0.6848463428006492
   },
-  "C3_random_grouping_pca_mlp": {
-    "n": 1090,
-    "mse": 1.1715447626820552,
-    "mae": 0.8849368298501061
+  "C_random_grouping_pca_mlp_assay": {
+    "mse_mean": 1.403244682661638,
+    "mse_std": 0.011345682917388316,
+    "mse_min": 1.3918096586871782,
+    "mse_max": 1.4201829502375993,
+    "mae_mean": 0.953329632229188,
+    "mae_std": 0.006226633949449325,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "pca_explained_var": 0.6848463428006492
   },
-  "D3_no_class_pca_mlp": {
-    "n": 1090,
-    "mse": 1.2216730085203447,
-    "mae": 0.9084095491787514
+  "D_no_class_pca_mlp_assay": {
+    "mse_mean": 1.526144698273469,
+    "mse_std": 0.020234003403572995,
+    "mse_min": 1.4938516338271761,
+    "mse_max": 1.557114995034425,
+    "mae_mean": 0.994407069582483,
+    "mae_std": 0.008901784151125322,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "pca_explained_var": 0.6848463428006492
   },
   "n_pca_components": 50,
-  "note": "Non-linear (small MLP) version of the within-doc-demeaned comparison in h1_within_doc_results.json, on PCA(50)-reduced fingerprints instead of the raw 2048-dim input (needed -- a raw-fingerprint MLP overfits badly with only 8725 train rows). Compare against A2/C2/D2 in h1_within_doc_results.json (ridge, same within-doc-demeaned setup): if a non-linear model lets class pull ahead of random/no-class where ridge couldn't, that's the signal class IS being left on the table by a linear model; if A3 still doesn't beat C3/D3, the earlier null looks more fundamental, not just a modeling-capacity artifact."
+  "n_seeds_ensembled": 5,
+  "note": "Take 4: adds assay_format (biochemical/cellular/unknown) as an explicit feature, and reports mean+/-std MSE/MAE across N_SEEDS model-init seeds instead of a single run, since take 3's single-seed numbers turned out to be seed-sensitive on the leakage-aware split (overlapping ranges between real and random class). Compare A vs C: if A's mse_mean is clearly below C's mse_mean by more than roughly one mse_std, that is a more statistically honest version of 'real class helps'."
 }

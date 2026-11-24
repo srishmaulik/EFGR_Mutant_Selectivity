@@ -1,53 +1,56 @@
 """
-H1, take 3: can a non-linear model catch a class effect that ridge regression
-can't?
+H1, take 4 (supersedes take 3 in place -- same file, improved):
 
-Takes 1 and 2 both used ridge (a straight line) on the full 2048-bit
-fingerprint. A straight line through 2048 sparse bits, regularized hard
-enough not to overfit 8725 rows, has limited room to represent "potency
-depends on fingerprint AND mutation class in a complicated, interacting way."
-This script tests whether a small non-linear model, given room to actually
-fit (via PCA to cut the input down to something an MLP this size can learn
-from 8725 rows without just memorizing), finds a class effect ridge missed.
+Take 3 found a non-linear model could catch a class effect ridge couldn't,
+but that result got shaky once re-checked on the leakage-aware split
+(h1_results_leakage_aware_split.json): real class's seed-to-seed MSE range
+started overlapping with the random-grouping control's range. This version
+tries to recover a cleaner signal two ways, instead of just adding model
+complexity:
 
-Two things carried over from take 2 because they measurably helped there:
-  - PCA on the fingerprint, fit on TRAIN rows only (50 components), instead
-    of the raw 2048-dim sparse input -- this is what made the earlier raw-
-    fingerprint MLP attempt overfit catastrophically (131k first-layer
-    params vs 8725 rows); 50 dims is small enough for a small MLP to
-    actually generalize.
-  - Within-document demeaning of the TRAIN target (same "within" trick as
-    take 2), since paper-to-paper assay noise dominates and swamps weaker
-    effects otherwise. Evaluated back on raw pIC50 via
-    train_grand_mean + model(features), same as take 2 -- no leakage, a new
-    test document's own offset is never used.
+  1. assay_format as an explicit feature (biochemical / cellular / unknown).
+     We already knew assay format is a big source of cross-document noise;
+     giving the model that signal directly, instead of only averaging it
+     out via within-document demeaning, should help it separate "this
+     measurement is just noisier because of its assay" from "this is a real
+     potency difference."
+  2. Ensembling across model-init seeds instead of reporting one run. Take
+     3's seed-sensitivity was itself evidence the single-seed estimate
+     wasn't reliable -- report mean +/- std across N_SEEDS runs for every
+     condition, so the comparison is honest about uncertainty instead of
+     picking whichever seed looks best.
 
-Same 3 pooled conditions as before (per-genotype ridge, B, is unchanged and
-not repeated here -- see h1_comparison_results.json):
-  A3. Class-aware MLP  -- PCA fingerprint + REAL class one-hot
-  C3. Random-grouping MLP -- PCA fingerprint + FAKE class one-hot (control)
-  D3. No-class MLP     -- PCA fingerprint only
+Runs on the LEAKAGE-AWARE split by default now (row_splits_leakage_aware.csv)
+since that's the harder, more honest evaluation going forward; pass
+split_file="row_splits.csv" to reproduce the original take-3 numbers.
+
+Same pooled conditions as before (per-genotype ridge, B, is unchanged -- see
+h1_comparison_results.json):
+  A. Class-aware MLP      -- PCA fingerprint + assay_format + REAL class
+  C. Random-grouping MLP  -- PCA fingerprint + assay_format + FAKE class (control)
+  D. No-class MLP         -- PCA fingerprint + assay_format only
 """
 import json
 from pathlib import Path
 
 import numpy as np
 
-from class_map_rulebased import CLASS_MAP, CLASS_BUCKETS
+from class_map_rulebased import CLASS_MAP
 from train_h1_comparison import load_data, one_hot_classes, random_mapping, pooled_metrics
 from train_h1_within_doc import demean_within_document
 
 HERE = Path(__file__).resolve().parent
-RNG = np.random.default_rng(0)
 N_PCA = 50
+N_SEEDS = 5
+DEFAULT_SPLIT_FILE = "row_splits_leakage_aware.csv"
+ASSAY_CATEGORIES = ["biochemical", "cellular", "unknown"]
 
 
 def fit_pca(X_train, n_components):
     mu = X_train.mean(axis=0)
     Xc = X_train - mu
-    # economy SVD -- Xc is (n, 2048), n ~ 8725, fine for numpy's svd
     U, S, Vt = np.linalg.svd(Xc, full_matrices=False)
-    components = Vt[:n_components]  # (n_components, 2048)
+    components = Vt[:n_components]
     explained = (S[:n_components] ** 2).sum() / (S ** 2).sum()
     return mu, components, explained
 
@@ -56,9 +59,16 @@ def apply_pca(X, mu, components):
     return (X - mu) @ components.T
 
 
+def one_hot_assay_format(assay_format):
+    out = np.zeros((len(assay_format), len(ASSAY_CATEGORIES)), dtype=np.float64)
+    for i, cat in enumerate(ASSAY_CATEGORIES):
+        out[:, i] = (assay_format == cat).astype(np.float64)
+    return out
+
+
 # ---------------- small MLP, pure numpy, with weight decay ----------------
 
-def init_mlp(input_dim, hidden, seed=0):
+def init_mlp(input_dim, hidden, seed):
     rng = np.random.default_rng(seed)
     return {
         "W1": rng.standard_normal((input_dim, hidden)) * np.sqrt(2.0 / input_dim),
@@ -74,14 +84,15 @@ def forward(params, X):
     return a1 @ params["W2"] + params["b2"], z1, a1
 
 
-def train_mlp(X_train, y_train, X_val, y_val, hidden=16, lr=3e-4, wd=3e-2,
-              epochs=150, batch_size=256, patience=15, seed=0):
+def train_mlp(X_train, y_train, X_val, y_val, seed, hidden=16, lr=3e-4, wd=3e-2,
+              epochs=150, batch_size=256, patience=15):
     n, d = X_train.shape
     mu, sigma = X_train.mean(axis=0), X_train.std(axis=0)
     sigma[sigma < 1e-3] = 1.0
     Xtr = (X_train - mu) / sigma
     Xva = (X_val - mu) / sigma
 
+    rng = np.random.default_rng(seed)
     params = init_mlp(d, hidden=hidden, seed=seed)
     m = {k: np.zeros_like(v) for k, v in params.items()}
     v = {k: np.zeros_like(v) for k, v in params.items()}
@@ -90,7 +101,7 @@ def train_mlp(X_train, y_train, X_val, y_val, hidden=16, lr=3e-4, wd=3e-2,
     best_val, best_params, no_improve = np.inf, None, 0
 
     for epoch in range(epochs):
-        order = RNG.permutation(n)
+        order = rng.permutation(n)
         for start in range(0, n, batch_size):
             idx = order[start:start + batch_size]
             xb, yb = Xtr[idx], y_train[idx]
@@ -119,7 +130,7 @@ def train_mlp(X_train, y_train, X_val, y_val, hidden=16, lr=3e-4, wd=3e-2,
             no_improve += 1
             if no_improve >= patience:
                 break
-    return best_params, mu, sigma, best_val
+    return best_params, mu, sigma
 
 
 def predict_mlp(params, mu, sigma, X):
@@ -127,75 +138,92 @@ def predict_mlp(params, mu, sigma, X):
     return out
 
 
-def train_pca_mlp(X, y, doc, split, class_oh=None, tag=""):
+def train_pca_mlp_ensemble(X, y, doc, assay_oh, split, class_oh=None, tag="", n_seeds=N_SEEDS):
     tr, va, te = split == "train", split == "val", split == "test"
 
     pca_mu, components, explained = fit_pca(X[tr], N_PCA)
     Xp = apply_pca(X, pca_mu, components)
+    Xp = np.hstack([Xp, assay_oh])
     if class_oh is not None:
         Xp = np.hstack([Xp, class_oh])
 
     y_train_demeaned = demean_within_document(y, doc, tr)
     grand_mean = y[tr].mean()
 
-    params, mu, sigma, best_val_demeaned = train_mlp(
-        Xp[tr], y_train_demeaned, Xp[va], y[va] - grand_mean)
+    mses, maes = [], []
+    for seed in range(n_seeds):
+        params, mu, sigma = train_mlp(Xp[tr], y_train_demeaned, Xp[va], y[va] - grand_mean, seed=seed)
+        test_pred = grand_mean + predict_mlp(params, mu, sigma, Xp[te])
+        m = pooled_metrics(y[te], test_pred)
+        mses.append(m["mse"])
+        maes.append(m["mae"])
 
-    test_pred = grand_mean + predict_mlp(params, mu, sigma, Xp[te])
-    metrics = pooled_metrics(y[te], test_pred)
+    result = {
+        "mse_mean": float(np.mean(mses)), "mse_std": float(np.std(mses)),
+        "mse_min": float(np.min(mses)), "mse_max": float(np.max(mses)),
+        "mae_mean": float(np.mean(maes)), "mae_std": float(np.std(maes)),
+        "n_seeds": n_seeds, "n_test": int(te.sum()), "pca_explained_var": float(explained),
+    }
     print(f"  [{tag}] PCA explained_var={explained:.3f}  "
-          f"test n={metrics['n']} mse={metrics['mse']:.4f} mae={metrics['mae']:.4f}")
-    return metrics
+          f"test mse={result['mse_mean']:.4f}+/-{result['mse_std']:.4f} "
+          f"(range {result['mse_min']:.4f}-{result['mse_max']:.4f})  "
+          f"mae={result['mae_mean']:.4f}+/-{result['mae_std']:.4f}")
+    return result
 
 
-def main():
-    X, y, genotype, split, mkey = load_data()
+def main(split_file=DEFAULT_SPLIT_FILE):
+    X, y, genotype, split, mkey = load_data(split_file=split_file)
     d = np.load(HERE / "mgn_eligible_fingerprints.npz", allow_pickle=True)
     doc = d["document_key"]
+    assay_oh = one_hot_assay_format(d["assay_format"])
 
+    print(f"Split file: {split_file}")
     print(f"Loaded {len(y)} rows. Split sizes: "
           f"train={int((split=='train').sum())} val={int((split=='val').sum())} test={int((split=='test').sum())}")
-    print(f"\nFitting PCA({N_PCA})-reduced, within-doc-demeaned MLPs:")
+    print(f"\nFitting PCA({N_PCA}) + assay_format MLPs, ensembled over {N_SEEDS} seeds each:")
 
-    metrics_d3 = train_pca_mlp(X, y, doc, split, class_oh=None,
-                                tag="D3: no-class MLP")
+    result_d = train_pca_mlp_ensemble(X, y, doc, assay_oh, split, class_oh=None,
+                                        tag="D: no-class MLP + assay_format")
 
     class_oh_real = one_hot_classes(genotype, CLASS_MAP)
-    metrics_a3 = train_pca_mlp(X, y, doc, split, class_oh=class_oh_real,
-                                tag="A3: class-aware MLP (real)")
+    result_a = train_pca_mlp_ensemble(X, y, doc, assay_oh, split, class_oh=class_oh_real,
+                                        tag="A: class-aware MLP (real) + assay_format")
 
     rand_map = random_mapping(np.unique(genotype), seed=0)
     class_oh_random = one_hot_classes(genotype, rand_map)
-    metrics_c3 = train_pca_mlp(X, y, doc, split, class_oh=class_oh_random,
-                                tag="C3: random-grouping MLP")
+    result_c = train_pca_mlp_ensemble(X, y, doc, assay_oh, split, class_oh=class_oh_random,
+                                        tag="C: random-grouping MLP + assay_format")
 
     results = {
-        "A3_class_aware_pca_mlp": metrics_a3,
-        "C3_random_grouping_pca_mlp": metrics_c3,
-        "D3_no_class_pca_mlp": metrics_d3,
+        "split_file": split_file,
+        "A_class_aware_pca_mlp_assay": result_a,
+        "C_random_grouping_pca_mlp_assay": result_c,
+        "D_no_class_pca_mlp_assay": result_d,
         "n_pca_components": N_PCA,
-        "note": "Non-linear (small MLP) version of the within-doc-demeaned "
-                "comparison in h1_within_doc_results.json, on PCA(50)-reduced "
-                "fingerprints instead of the raw 2048-dim input (needed -- a "
-                "raw-fingerprint MLP overfits badly with only 8725 train rows). "
-                "Compare against A2/C2/D2 in h1_within_doc_results.json (ridge, "
-                "same within-doc-demeaned setup): if a non-linear model lets "
-                "class pull ahead of random/no-class where ridge couldn't, "
-                "that's the signal class IS being left on the table by a "
-                "linear model; if A3 still doesn't beat C3/D3, the earlier "
-                "null looks more fundamental, not just a modeling-capacity "
-                "artifact.",
+        "n_seeds_ensembled": N_SEEDS,
+        "note": "Take 4: adds assay_format (biochemical/cellular/unknown) as an "
+                "explicit feature, and reports mean+/-std MSE/MAE across "
+                "N_SEEDS model-init seeds instead of a single run, since take "
+                "3's single-seed numbers turned out to be seed-sensitive on "
+                "the leakage-aware split (overlapping ranges between real and "
+                "random class). Compare A vs C: if A's mse_mean is clearly "
+                "below C's mse_mean by more than roughly one mse_std, that is "
+                "a more statistically honest version of 'real class helps'.",
     }
     with open(HERE / "h1_pca_mlp_results.json", "w") as f:
         json.dump(results, f, indent=2)
 
-    print("\n=== H1, take 3: PCA + non-linear model ===")
-    for name, m in [("A3: class-aware MLP (real)", metrics_a3),
-                    ("C3: random-grouping MLP", metrics_c3),
-                    ("D3: no-class MLP", metrics_d3)]:
-        print(f"{name:30s} n={m['n']:4d}  MSE={m['mse']:.4f}  MAE={m['mae']:.4f}")
-    print(f"\n(for reference, take 2 linear/ridge results: A2=1.270 C2=1.255 D2=1.253)")
-    print(f"Full results written to {HERE / 'h1_pca_mlp_results.json'}")
+    print("\n=== H1, take 4: PCA + assay_format + non-linear model, seed-ensembled ===")
+    for name, r in [("A: class-aware (real)", result_a),
+                    ("C: random-grouping", result_c),
+                    ("D: no-class", result_d)]:
+        print(f"{name:26s} MSE={r['mse_mean']:.4f}+/-{r['mse_std']:.4f}  MAE={r['mae_mean']:.4f}+/-{r['mae_std']:.4f}")
+
+    gap = result_c["mse_mean"] - result_a["mse_mean"]
+    pooled_std = (result_a["mse_std"] ** 2 + result_c["mse_std"] ** 2) ** 0.5
+    print(f"\nA vs C mean MSE gap: {gap:+.4f}  (combined std: {pooled_std:.4f}) "
+          f"-> {'clear separation' if abs(gap) > pooled_std else 'within noise of each other'}")
+    print(f"\nFull results written to {HERE / 'h1_pca_mlp_results.json'}")
 
 
 if __name__ == "__main__":

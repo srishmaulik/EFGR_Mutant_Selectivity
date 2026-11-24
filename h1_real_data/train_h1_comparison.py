@@ -37,7 +37,7 @@ HERE = Path(__file__).resolve().parent
 ALPHAS = (1.0, 10.0, 30.0, 100.0, 300.0, 1000.0, 3000.0)
 
 
-def load_data():
+def load_data(split_file="row_splits.csv"):
     d = np.load(HERE / "mgn_eligible_fingerprints.npz", allow_pickle=True)
     X = d["X"].astype(np.float64)
     y = d["pActivity"].astype(np.float64)
@@ -45,7 +45,7 @@ def load_data():
     mkey = d["measurement_key"]
 
     split_by_key = {}
-    with open(HERE / "row_splits.csv", newline="") as f:
+    with open(HERE / split_file, newline="") as f:
         for row in csv.DictReader(f):
             split_by_key[row["measurement_key"]] = row["split"]
     split = np.array([split_by_key[k] for k in mkey])
