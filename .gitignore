@@ -4,7 +4,15 @@
 
 *.npy
 *.npz
+*.pyc
 *.zip
 .DS_Store
 __pycache__/
-Data/egfr_downloadable_claude/
+Data/
+modeling_prep_mtl*/
+inventory_run*/
+h3_selectivity/models_backup_1125/
+h3_selectivity/outputs/models_run1/
+
+!h3_selectivity/outputs/models/h1_embeddings/
+!h3_selectivity/outputs/models/h1_embeddings/*.npz
