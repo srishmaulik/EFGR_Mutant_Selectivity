@@ -1,0 +1,52 @@
+{
+  "val_mae": 0.8188430070877075,
+  "val_rmse": 1.092989444732666,
+  "val_pearson": 0.45109683044338617,
+  "val_spearman": 0.45685010460882924,
+  "best_epoch": 20,
+  "best_val_mae": 0.8188430070877075,
+  "n_val": 1002,
+  "arm": "class_delta",
+  "enc_widths": [
+    256,
+    128
+  ],
+  "hidden_dim": 64,
+  "n_hidden": 2,
+  "dropout": 0.15,
+  "lam": 0.05,
+  "lr": 0.001,
+  "wd": 0.01,
+  "seed": 0,
+  "tag": "class_delta_w256_128_h64_L2_s0",
+  "n_train": 6670,
+  "n_compounds": 4437,
+  "z_drug_shape": [
+    4437,
+    128
+  ],
+  "class_order": [
+    "Classical-Like",
+    "T790M-like-3S",
+    "T790M-like-3R",
+    "PACC",
+    "WT"
+  ],
+  "group_names": [
+    "Ex19del",
+    "L858R",
+    "L861Q",
+    "Ex19del+L858R+T790M",
+    "Ex19del+T790M",
+    "L858R+T790M",
+    "T790M",
+    "C797S+Ex19del+T790M",
+    "C797S+L858R+T790M",
+    "C797S+T790M",
+    "C797S+L858R",
+    "G719C",
+    "G719S",
+    "S768I",
+    "WT"
+  ]
+}
