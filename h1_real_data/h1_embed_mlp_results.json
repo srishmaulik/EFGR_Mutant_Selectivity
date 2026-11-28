@@ -1,0 +1,244 @@
+{
+  "split_file": "row_splits_leakage_aware.csv",
+  "hyperparameter_search": {
+    "search_epochs": 120,
+    "search_patience": 15,
+    "candidates": [
+      {
+        "name": "default",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.05,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.22042251849276,
+        "test_mse_1seed": 1.2705948400296916
+      },
+      {
+        "name": "smaller_encoder",
+        "hparams": {
+          "enc_widths": [
+            128,
+            64
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.05,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.18686676034394,
+        "test_mse_1seed": 1.213692503146527
+      },
+      {
+        "name": "bigger_encoder",
+        "hparams": {
+          "enc_widths": [
+            512,
+            256
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.05,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.177985226158481,
+        "test_mse_1seed": 1.2202545483533616
+      },
+      {
+        "name": "more_dropout",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.3,
+          "lr": 0.001,
+          "lam": 0.05,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.2107345548338482,
+        "test_mse_1seed": 1.2267135048015527
+      },
+      {
+        "name": "lower_lr",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.0003,
+          "lam": 0.05,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.1948028529931265,
+        "test_mse_1seed": 1.2176981016863706
+      },
+      {
+        "name": "stronger_delta_penalty",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.2,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.1842037415116318,
+        "test_mse_1seed": 1.2613304684321156
+      },
+      {
+        "name": "weaker_delta_penalty",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.01,
+          "wd": 0.01,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.1965793941826741,
+        "test_mse_1seed": 1.2122255565492728
+      },
+      {
+        "name": "less_wd",
+        "hparams": {
+          "enc_widths": [
+            256,
+            128
+          ],
+          "hidden_dims": [
+            64,
+            32
+          ],
+          "head_dropout": 0.15,
+          "lr": 0.001,
+          "lam": 0.05,
+          "wd": 0.001,
+          "epochs": 120,
+          "patience": 15
+        },
+        "val_mse": 1.20834728925792,
+        "test_mse_1seed": 1.320495678259683
+      }
+    ],
+    "winner": "bigger_encoder",
+    "winning_hparams": {
+      "enc_widths": [
+        512,
+        256
+      ],
+      "hidden_dims": [
+        64,
+        32
+      ],
+      "head_dropout": 0.15,
+      "lr": 0.001,
+      "lam": 0.05,
+      "wd": 0.01,
+      "epochs": 120,
+      "patience": 15
+    }
+  },
+  "A_class_aware_embed_mlp": {
+    "mse_mean": 1.2297060117830927,
+    "mse_std": 0.029417663147548158,
+    "mse_min": 1.1923483353181352,
+    "mse_max": 1.278714153918762,
+    "mae_mean": 0.8936709046152729,
+    "mae_std": 0.013349225740214415,
+    "train_mse_mean": 1.1957760244119908,
+    "train_mse_std": 0.046528883411592434,
+    "val_mse_mean": 1.2084372137560722,
+    "val_mse_std": 0.035199430071150874,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "n_train": 8725,
+    "n_val": 1091
+  },
+  "C_random_grouping_embed_mlp": {
+    "mse_mean": 1.2969932448386798,
+    "mse_std": 0.037008524214442715,
+    "mse_min": 1.2417245836002568,
+    "mse_max": 1.3383083285999315,
+    "mae_mean": 0.9120742568832109,
+    "mae_std": 0.01416807288054439,
+    "train_mse_mean": 1.1729786764543069,
+    "train_mse_std": 0.03142742468399892,
+    "val_mse_mean": 1.292042854008003,
+    "val_mse_std": 0.01801021018271548,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "n_train": 8725,
+    "n_val": 1091
+  },
+  "D_no_class_embed_mlp": {
+    "mse_mean": 1.4116945620967654,
+    "mse_std": 0.03550306694576407,
+    "mse_min": 1.3718293142726008,
+    "mse_max": 1.4636534355769577,
+    "mae_mean": 0.9592645558697525,
+    "mae_std": 0.014294113524521463,
+    "train_mse_mean": 1.3270846542859644,
+    "train_mse_std": 0.018122302454363595,
+    "val_mse_mean": 1.3541242009011307,
+    "val_mse_std": 0.05170004025843212,
+    "n_seeds": 5,
+    "n_test": 1090,
+    "n_train": 8725,
+    "n_val": 1091
+  },
+  "n_seeds_ensembled": 5,
+  "architecture": "ported from h3_selectivity/models/nn_models.py (DeepMorganPhyschemEncoder + GatedHeadMLP, arm=class_delta); physchem branch dropped (needs rdkit, not installed here); retrained on H1's own leakage-aware split and rule-based class map; hyperparameters re-tuned on val MSE (see hyperparameter_search)."
+}
