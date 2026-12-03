@@ -75,7 +75,7 @@ Against the real data, once both dependencies land:
 
 ```bash
 python3 train_class_aware.py \
-    --data-dir modeling_prep_mtl_20261108_204359 \
+    --data-dir dataset \
     --split-file experiment1_setup/splits/split_assignments.csv \
     --catalog ../batch2_curation_tools/task1_catalog_validator/st4_catalog.csv \
     --output-dir m3_run

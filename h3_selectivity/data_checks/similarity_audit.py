@@ -15,7 +15,7 @@ def tanimoto_bits(a: set[int], b: set[int]) -> float:
 
 
 def settings_from_existing() -> tuple[int, int, str]:
-    script = ROOT / "modeling_prep_mtl_20261108_204359 2/compute_fingerprints.py"
+    script = ROOT / "dataset/compute_fingerprints.py"
     if script.exists():
         text = script.read_text(errors="replace")
         radius = re.search(r"FP_RADIUS\s*=\s*(\d+)", text)

@@ -46,7 +46,7 @@ Against the real data, once it exists (drop `--allow-nonstandard-split-sizes`):
 
 ```bash
 python3 train_m0_baseline.py \
-    --data-dir ../modeling_prep_mtl_20261108_204359 \
+    --data-dir ../dataset \
     --split-file ../experiment1_setup/splits/split_assignments.csv \
     --output-dir m0_run
 ```

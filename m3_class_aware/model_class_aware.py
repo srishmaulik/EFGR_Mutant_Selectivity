@@ -1,6 +1,6 @@
 """
 model_class_aware.py — M3: the same shared-network architecture as M2
-(fingerpprint_model.py's [2048, 256, 190, 135] stack), with one change:
+(fingerprint_model.py's [2048, 256, 190, 135] stack), with one change:
 the input is the 2048-dim fingerprint concatenated with a one-hot Robichaux
 class vector. That's the ONLY architectural difference from M2 -- same
 depth, same hidden widths, same output size, same masked multi-task loss.

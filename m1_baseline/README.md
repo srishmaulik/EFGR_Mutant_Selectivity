@@ -60,7 +60,7 @@ so the script enforces the real frozen split sizes and 135-task count):
 
 ```bash
 python3 single_task_baseline.py \
-    --data-dir modeling_prep_mtl_20261108_204359 \
+    --data-dir dataset \
     --split-file experiment1_setup/splits/split_assignments.csv \
     --output-dir m1_run
 ```

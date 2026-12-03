@@ -9,7 +9,7 @@ import pandas as pd
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-ACTIVE_MEASUREMENTS = REPO_ROOT / "modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv"
+ACTIVE_MEASUREMENTS = REPO_ROOT / "dataset/measurements_genotype_named.csv"
 REFERENCE_MEASUREMENTS = REPO_ROOT / "modeling_prep_mtl_20261108_204359/measurements_genotype_named.csv"
 CLASS_MAP = REPO_ROOT / "egfr_clean/genotype_to_class.csv"
 SPLIT_ASSIGNMENTS = REPO_ROOT / "h1_real_data/split_assignments.csv"

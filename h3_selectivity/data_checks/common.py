@@ -8,7 +8,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA_PATH = ROOT / "modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv"
+DATA_PATH = ROOT / "dataset/measurements_genotype_named.csv"
 SPLIT_PATH = ROOT / "h1_real_data/split_assignments.csv"
 MAP_PATH = ROOT / "egfr_clean/genotype_to_class.csv"
 PAIRS_PATH = ROOT / "h3_selectivity/outputs/delta_pic50_pairs.csv"

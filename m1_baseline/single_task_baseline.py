@@ -29,7 +29,7 @@ directly comparable to the "val_masked_mse" column in M2's metrics.csv,
 because it's the same pooled-SSE-over-observed-entries quantity, just
 assembled from 135 separate models instead of one shared one.
 
-Data contract: identical to fingerpprint_model.py (see data_loader.py).
+Data contract: identical to fingerprint_model.py (see data_loader.py).
 """
 from __future__ import annotations
 

@@ -2,7 +2,7 @@
 data_loader.py
 
 Loads the frozen EGFR multi-task potency dataset. this is the SAME data
-contract as fingerpprint_model.py, re-implemented
+contract as fingerprint_model.py, re-implemented
 here so M1 (single-task baseline) reads the exact same files, with the
 exact same validation checks, so a comparison between M1 and M2 is on
 matched data, not two scripts that quietly disagree about row order,
