@@ -130,6 +130,43 @@ class H1Tests(unittest.TestCase):
                     - model.forward_gate(z_drug, pair["wt_gate"], pair["wt_geno"], pair["wt_tokens"], pair["wt_assay"]))
         self.assertTrue(torch.allclose(delta, expected))
 
+    def test_unpivot_h3_pairs_drops_nonexact_individual_rows(self):
+        pairs = pd.DataFrame([
+            {"resolved_compound_id": "C1", "document_key": "D1", "mutant_genotype": "L858R",
+             "class": "Classical-Like", "split": "val", "ik14": "IK1", "smiles": "CC",
+             "delta_kind": "LOWER_BOUND_ON_SELECTIVITY", "pIC50_mut": 8.0, "pIC50_wt": 6.0,
+             "status_mut": "EXACT", "status_wt": "GT", "assay_format_mut": "cellular",
+             "assay_format_wt": "cellular", "n_side_rows_mut": 1, "n_side_rows_wt": 1,
+             "measurement_keys_mut": "m1", "measurement_keys_wt": "m2"},
+            {"resolved_compound_id": "C2", "document_key": "D2", "mutant_genotype": "T790M",
+             "class": "T790M-like-3S", "split": "test", "ik14": "IK2", "smiles": "CCC",
+             "delta_kind": "UPPER_BOUND_ON_SELECTIVITY", "pIC50_mut": 7.0, "pIC50_wt": 5.0,
+             "status_mut": "LT", "status_wt": "EXACT", "assay_format_mut": "biochemical",
+             "assay_format_wt": "biochemical", "n_side_rows_mut": 1, "n_side_rows_wt": 1,
+             "measurement_keys_mut": "m3", "measurement_keys_wt": "m4"},
+        ])
+        single = data_h1.unpivot_h3_pairs_to_single_rows(pairs)
+        self.assertEqual(len(single), 4)
+        exact = data_h1.exact_h3_single_rows(single)
+        self.assertEqual(len(exact), 2)
+        self.assertEqual(set(exact["role"]), {"mutant", "wt"})
+        self.assertEqual(set(exact["relation"]), {"="})
+        self.assertIn("L858R", set(exact["genotype_label"]))
+        self.assertIn("WT", set(exact["genotype_label"]))
+
+    def test_h3_unpivoted_eval_doc_separation_overlap_cap_and_seed(self):
+        h1 = data_h1.load()
+        capped_a, audit_a = data_h1.build_h3_unpivoted_eval_splits(h1, max_overlap=0.15, seed=0)
+        capped_b, audit_b = data_h1.build_h3_unpivoted_eval_splits(h1, max_overlap=0.15, seed=0)
+        h1_train_docs = set(h1.rows.loc[h1.rows["split"].eq("train"), "document_key"].astype(str))
+        self.assertEqual(len(set(capped_a["document_key"].astype(str)) & h1_train_docs), 0)
+        self.assertLessEqual(audit_a["unique_overlap_ratio"], 0.15)
+        self.assertLessEqual(audit_a["row_overlap_ratio"], 0.15)
+        self.assertEqual(audit_a["kept_seen_ik14"], audit_b["kept_seen_ik14"])
+        self.assertEqual(capped_a[["pair_key", "role", "split"]].to_dict("records"),
+                         capped_b[["pair_key", "role", "split"]].to_dict("records"))
+        self.assertTrue(set(capped_a["split"]).issubset({"val", "test"}))
+
 
 if __name__ == "__main__":
     unittest.main()

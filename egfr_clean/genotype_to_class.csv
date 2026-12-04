@@ -1,0 +1,25 @@
+genotype_label,class,evidence
+WT,WT,reference
+L858R,Classical-Like,exact
+L861Q,Classical-Like,exact
+Ex19del,Classical-Like,exact
+T790M,T790M-like-3S,exact
+G719S,PACC,exact
+S768I,PACC,exact
+L858R+T790M,T790M-like-3S,same mutations as L858R/T790M in class file
+Ex19del+T790M,T790M-like-3S,same mutations as Ex19del/T790M in class file
+C797S+L858R+T790M,T790M-like-3R,same mutations as L858R/T790M/C797S in class file
+C797S+Ex19del+T790M,T790M-like-3R,same mutations as Ex19del/T790M/C797S in class file
+C797S+L858R,PACC,same mutations as L858R/C797S in class file
+C797S+Ex19del,PACC,same mutations as Ex19del/C797S in class file
+Ex19del+L858R+T790M,T790M-like-3S,my rule: no exact entry; both T790M sub-combinations in file are 3S; 1 document only
+C797S+T790M,T790M-like-3R,my rule: no exact entry; paper text says T790M plus C797S is 3R and both C797S triples in file are 3R
+G719C,PACC,my rule: not in class file; paper text lists G719X as PACC; verify
+AMBIGUOUS_PANEL,,exclude: genotype not resolved
+Ex20ins,,unmapped: class depends on insertion position
+Ex20ins+T790M,,unmapped
+Ex20ins+L858R,,unmapped
+C797S,,unmapped: no bare C797S in class file
+L858M+T790M,,unmapped: L858M not in class file
+Ex19del+L858R,,unmapped: 1 row
+L834R,,unmapped: 1 row
