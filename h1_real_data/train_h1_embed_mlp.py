@@ -68,7 +68,8 @@ def geno_indices(genotype):
 
 
 def train_one_seed(X, y_demeaned, y_val, assay_oh, geno_oh, gate_oh, n_gates, use_geno, n_geno,
-                    tr, va, te, grand_mean, seed, hparams=None, return_model=False, y_train_actual=None):
+                    tr, va, te, grand_mean, seed, hparams=None, return_model=False, y_train_actual=None,
+                    frozen_geno_idx=None):
     hp = dict(enc_widths=(256, 128), hidden_dims=(64, 32), bit_dropout=0.2, head_dropout=0.15,
               lr=LR, wd=WD, lam=LAM, epochs=EPOCHS, patience=PATIENCE, batch=BATCH)
     if hparams:
@@ -102,6 +103,14 @@ def train_one_seed(X, y_demeaned, y_val, assay_oh, geno_oh, gate_oh, n_gates, us
             grads = model.backward(2.0 * d_output, cache)  # d(e^2)/de = 2e
             if use_geno:
                 grads["Wdelta"] = grads["Wdelta"] + hp["lam"] * model.penalty_grad()
+                if frozen_geno_idx is not None:
+                    # These genotypes are the only member of their class bucket, so
+                    # the class gate and the genotype delta carry identical
+                    # information -- two knobs for one fact. That redundancy makes
+                    # the split between them unstable (fits train fine, doesn't
+                    # generalize). Freezing their delta at its zero-init lets class
+                    # alone carry the signal, with no information lost.
+                    grads["Wdelta"][frozen_geno_idx, :] = 0.0
             opt.step(model, grads)
 
         val_out, _ = model.forward(Xva, assay_va, geno_va, gate_va, training=False)
@@ -128,7 +137,7 @@ def train_one_seed(X, y_demeaned, y_val, assay_oh, geno_oh, gate_oh, n_gates, us
 
 
 def train_condition(X, y, doc, assay_oh, split, gate_idx, n_gates, use_geno, geno_oh, n_geno,
-                     tag, n_seeds=N_SEEDS, hparams=None):
+                     tag, n_seeds=N_SEEDS, hparams=None, frozen_geno_idx=None):
     tr, va, te = split == "train", split == "val", split == "test"
     gate_oh = one_hot(gate_idx, n_gates)
 
@@ -141,7 +150,8 @@ def train_condition(X, y, doc, assay_oh, split, gate_idx, n_gates, use_geno, gen
         test_pred, best_val, train_mse = train_one_seed(
             X, y_train_demeaned, y_val_centered,
             assay_oh, geno_oh, gate_oh, n_gates, use_geno, n_geno,
-            tr, va, te, grand_mean, seed=seed, hparams=hparams, y_train_actual=y[tr])
+            tr, va, te, grand_mean, seed=seed, hparams=hparams, y_train_actual=y[tr],
+            frozen_geno_idx=frozen_geno_idx)
         m = pooled_metrics(y[te], test_pred)
         mses.append(m["mse"])
         maes.append(m["mae"])
@@ -189,9 +199,22 @@ def main(split_file=DEFAULT_SPLIT_FILE, n_seeds=N_SEEDS):
 
     print("\n-- A: class-aware (real class gate + per-genotype delta) --")
     gate_a = gate_indices(genotype, CLASS_MAP)
+    # Genotypes that are the sole member of their real class bucket (currently
+    # just WT): for these, class and genotype carry identical information, so
+    # the gate and the delta are two knobs for one fact. Freeze their delta at
+    # zero so class alone carries the signal -- see train_one_seed for why.
+    uniq_genotypes = sorted(np.unique(genotype).tolist())
+    bucket_of = {g: (CLASS_MAP.get(g, "") or "Unclassed") for g in uniq_genotypes}
+    bucket_members = {}
+    for g, b in bucket_of.items():
+        bucket_members.setdefault(b, []).append(g)
+    singleton_genotypes = [members[0] for members in bucket_members.values() if len(members) == 1]
+    frozen_idx_a = np.array([uniq_genotypes.index(g) for g in singleton_genotypes], dtype=np.int64)
+    print(f"Singleton-genotype classes (genotype delta frozen for condition A): {singleton_genotypes}")
     result_a = train_condition(X, y, doc, assay_oh, split, gate_a, n_gates=len(CLASS_BUCKETS),
                                 use_geno=True, geno_oh=geno_oh, n_geno=n_geno,
-                                tag="A: class-aware embed-MLP (real class)", n_seeds=n_seeds)
+                                tag="A: class-aware embed-MLP (real class)", n_seeds=n_seeds,
+                                frozen_geno_idx=frozen_idx_a)
 
     print("\n-- C: random-grouping control (fake class gate + per-genotype delta) --")
     rand_map = random_mapping(np.unique(genotype), seed=0)

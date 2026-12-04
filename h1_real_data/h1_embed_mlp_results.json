@@ -1,244 +1,54 @@
 {
   "split_file": "row_splits_leakage_aware.csv",
-  "hyperparameter_search": {
-    "search_epochs": 120,
-    "search_patience": 15,
-    "candidates": [
-      {
-        "name": "default",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.05,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.22042251849276,
-        "test_mse_1seed": 1.2705948400296916
-      },
-      {
-        "name": "smaller_encoder",
-        "hparams": {
-          "enc_widths": [
-            128,
-            64
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.05,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.18686676034394,
-        "test_mse_1seed": 1.213692503146527
-      },
-      {
-        "name": "bigger_encoder",
-        "hparams": {
-          "enc_widths": [
-            512,
-            256
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.05,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.177985226158481,
-        "test_mse_1seed": 1.2202545483533616
-      },
-      {
-        "name": "more_dropout",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.3,
-          "lr": 0.001,
-          "lam": 0.05,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.2107345548338482,
-        "test_mse_1seed": 1.2267135048015527
-      },
-      {
-        "name": "lower_lr",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.0003,
-          "lam": 0.05,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.1948028529931265,
-        "test_mse_1seed": 1.2176981016863706
-      },
-      {
-        "name": "stronger_delta_penalty",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.2,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.1842037415116318,
-        "test_mse_1seed": 1.2613304684321156
-      },
-      {
-        "name": "weaker_delta_penalty",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.01,
-          "wd": 0.01,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.1965793941826741,
-        "test_mse_1seed": 1.2122255565492728
-      },
-      {
-        "name": "less_wd",
-        "hparams": {
-          "enc_widths": [
-            256,
-            128
-          ],
-          "hidden_dims": [
-            64,
-            32
-          ],
-          "head_dropout": 0.15,
-          "lr": 0.001,
-          "lam": 0.05,
-          "wd": 0.001,
-          "epochs": 120,
-          "patience": 15
-        },
-        "val_mse": 1.20834728925792,
-        "test_mse_1seed": 1.320495678259683
-      }
-    ],
-    "winner": "bigger_encoder",
-    "winning_hparams": {
-      "enc_widths": [
-        512,
-        256
-      ],
-      "hidden_dims": [
-        64,
-        32
-      ],
-      "head_dropout": 0.15,
-      "lr": 0.001,
-      "lam": 0.05,
-      "wd": 0.01,
-      "epochs": 120,
-      "patience": 15
-    }
-  },
   "A_class_aware_embed_mlp": {
-    "mse_mean": 1.2297060117830927,
-    "mse_std": 0.029417663147548158,
-    "mse_min": 1.1923483353181352,
-    "mse_max": 1.278714153918762,
-    "mae_mean": 0.8936709046152729,
-    "mae_std": 0.013349225740214415,
-    "train_mse_mean": 1.1957760244119908,
-    "train_mse_std": 0.046528883411592434,
-    "val_mse_mean": 1.2084372137560722,
-    "val_mse_std": 0.035199430071150874,
+    "mse_mean": 1.363222562615943,
+    "mse_std": 0.048852751518113476,
+    "mse_min": 1.3269722950414355,
+    "mse_max": 1.4544114111205657,
+    "mae_mean": 0.9388222927340799,
+    "mae_std": 0.0172099743199418,
+    "train_mse_mean": 1.2006523341280406,
+    "train_mse_std": 0.02985951965202624,
+    "val_mse_mean": 1.3689156472777733,
+    "val_mse_std": 0.04215420204090298,
     "n_seeds": 5,
-    "n_test": 1090,
-    "n_train": 8725,
-    "n_val": 1091
+    "n_test": 1005,
+    "n_train": 8896,
+    "n_val": 1005
   },
   "C_random_grouping_embed_mlp": {
-    "mse_mean": 1.2969932448386798,
-    "mse_std": 0.037008524214442715,
-    "mse_min": 1.2417245836002568,
-    "mse_max": 1.3383083285999315,
-    "mae_mean": 0.9120742568832109,
-    "mae_std": 0.01416807288054439,
-    "train_mse_mean": 1.1729786764543069,
-    "train_mse_std": 0.03142742468399892,
-    "val_mse_mean": 1.292042854008003,
-    "val_mse_std": 0.01801021018271548,
+    "mse_mean": 1.4034234602778677,
+    "mse_std": 0.03270334130308698,
+    "mse_min": 1.3633759020702012,
+    "mse_max": 1.4495280381806543,
+    "mae_mean": 0.9416496412403073,
+    "mae_std": 0.009289454875326793,
+    "train_mse_mean": 1.1592219428191959,
+    "train_mse_std": 0.02130264224817171,
+    "val_mse_mean": 1.3692830631806754,
+    "val_mse_std": 0.029258260670060328,
     "n_seeds": 5,
-    "n_test": 1090,
-    "n_train": 8725,
-    "n_val": 1091
+    "n_test": 1005,
+    "n_train": 8896,
+    "n_val": 1005
   },
   "D_no_class_embed_mlp": {
-    "mse_mean": 1.4116945620967654,
-    "mse_std": 0.03550306694576407,
-    "mse_min": 1.3718293142726008,
-    "mse_max": 1.4636534355769577,
-    "mae_mean": 0.9592645558697525,
-    "mae_std": 0.014294113524521463,
-    "train_mse_mean": 1.3270846542859644,
-    "train_mse_std": 0.018122302454363595,
-    "val_mse_mean": 1.3541242009011307,
-    "val_mse_std": 0.05170004025843212,
+    "mse_mean": 1.4590829522988638,
+    "mse_std": 0.06556250485544855,
+    "mse_min": 1.382749269361731,
+    "mse_max": 1.579766670311768,
+    "mae_mean": 0.9614118001497218,
+    "mae_std": 0.023708296640290345,
+    "train_mse_mean": 1.317279852954846,
+    "train_mse_std": 0.04646033386769396,
+    "val_mse_mean": 1.4349174543360383,
+    "val_mse_std": 0.0463225026078423,
     "n_seeds": 5,
-    "n_test": 1090,
-    "n_train": 8725,
-    "n_val": 1091
+    "n_test": 1005,
+    "n_train": 8896,
+    "n_val": 1005
   },
   "n_seeds_ensembled": 5,
-  "architecture": "ported from h3_selectivity/models/nn_models.py (DeepMorganPhyschemEncoder + GatedHeadMLP, arm=class_delta); physchem branch dropped (needs rdkit, not installed here); retrained on H1's own leakage-aware split and rule-based class map; hyperparameters re-tuned on val MSE (see hyperparameter_search)."
+  "architecture": "ported from h3_selectivity/models/nn_models.py (DeepMorganPhyschemEncoder + GatedHeadMLP, arm=class_delta); physchem branch dropped (needs rdkit, not installed here); retrained on H1's own leakage-aware split and rule-based class map.",
+  "note": "Compare to h1_pca_mlp_results.json (take-4, PCA(50)+MLP) for the architecture-change effect at matched split/class-map. Compare A vs C here the same way as before: if A's mse_mean is clearly below C's by more than ~one mse_std, real class-sharing is earning its keep."
 }

@@ -8,3 +8,4 @@
 .DS_Store
 __pycache__/
 Data/egfr_downloadable_claude/
+h1_real_data/logs/
