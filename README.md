@@ -15,7 +15,6 @@ class. Stanford CS230 project (Anisha Jaiswal, Srish Maulik).
 - `fingerprint_model.py` — M2's training script (shared MLP, no class input)
 - `baseline.py` / `baseline_results.txt` — Srish's early ΔpIC50 (selectivity) baseline
 
-See the "CS230 Project Plan" doc for the current task list and 3-day plan.
 
 ## Setup
 
