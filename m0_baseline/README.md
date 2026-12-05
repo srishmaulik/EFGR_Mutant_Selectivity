@@ -20,7 +20,7 @@ There's no separate synthetic-fixture generator here — `m0_baseline` reuses
 `m1_baseline/make_synthetic_fixture.py`'s output directly, since M0 needs
 nothing M1 doesn't already have a fixture for.
 
-## Status: not yet run on real data
+## Status: not yet validated against the real dataset
 
 Same blocker as M1 and M3: the real data files
 (`mtl_training_matrices.npz`, `row_manifest.csv`, `task_manifest.csv`,

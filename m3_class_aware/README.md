@@ -44,7 +44,7 @@ for a class that has one). Order is fixed in `class_mapper.CLASS_BUCKETS`
 and must not change once a model is trained — it fixes which one-hot
 column is which.
 
-## Status: not yet run on real data
+## Status: blocked on two real-data dependencies
 
 Needs two things neither of which exist in the repo yet:
 1. The same four files M1 is waiting on (`mtl_training_matrices.npz`,
