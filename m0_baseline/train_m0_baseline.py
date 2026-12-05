@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-train_m0_baseline.py — M0: the trivial baseline, no learning at all.
+train_m0_baseline.py - M0: the trivial baseline, no learning at all.
 
 For each task, predicts that task's own training-set mean for every row,
 no matter what the input molecule is. This is the floor every other model

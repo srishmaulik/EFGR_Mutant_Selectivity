@@ -1,11 +1,11 @@
-# Additional EGFR data vs frozen package v2 — 2026-10-16 (v2, full-package dedupe)
+# Additional EGFR data vs frozen package v2 - 2026-10-16 (v2, full-package dedupe)
 Dedupe against ALL 18 frozen package files (pairs v3c, labeled raw 55,115 ChEMBL
 rows, lit tables v5, robichaux_fig2_long/classes). Per-record status, not blanket
 source claims.
 
-## VERIFIED NEW — 5 sources
+## VERIFIED NEW - 5 sources
 
-### 1. cross2014_supp_table1.csv (51 rows) — NEW
+### 1. cross2014_supp_table1.csv (51 rows) - NEW
 Cross et al. 2014, Cancer Discov (AZD9291/osimertinib preclinical), Supplementary
 Table 1. Retrieved via AACR article page -> figshare collection 6546653
 (https://ndownloader.figshare.com/files/39995408) after PMC /bin was bot-walled.
@@ -31,7 +31,7 @@ L861Q for all three and L858R for AZ5104/AZ7550 do not; cellular rows'
 cell-line genotype labels are not literally labeled in frozen (compound
 present under alias).
 
-### 2. robichaux2018_exon20_panel.csv (24 rows) — NEW
+### 2. robichaux2018_exon20_panel.csv (24 rows) - NEW
 Robichaux et al. 2018, Nat Med (poziotinib), Suppl Table 1. Retrieved from
 static-content.springer.com (direct fetch, no wall):
 https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-018-0007-9/MediaObjects/41591_2018_7_MOESM1_ESM.pdf
@@ -44,7 +44,7 @@ Dedupe: frozen pairs have poziotinib only from 2019/2023 docs; lit CSV poziotini
 is Zhao2024. Robichaux 2018 not captured. Caveat: per-variant values are in
 main-text figures only; this table is the N=6 average.
 
-### 3. yasuda2013_km_ki_panel.csv (4 genotypes) — NEW (doc-agent cross-verified)
+### 3. yasuda2013_km_ki_panel.csv (4 genotypes) - NEW (doc-agent cross-verified)
 Yasuda 2013 Sci Transl Med (PMC3954775) main-text Table 1. Same-assay enzyme
 kinetics (kinase domain 696-1022, triplicate): measured Km[ATP], reported
 Ki[gefitinib]; WT/L858R/D770_N771insNPG/A763_Y764insFQEA. First exon-20 Km values
@@ -54,7 +54,7 @@ says "measured Ki" but exact fit not confirmed - not established as direct
 binding or as derived-from-IC50. Yasuda Sup Fig 4 (gefitinib curves across ATP x
 4 genotypes) sits in blocked PMC .doc supplements - not retrieved.
 
-### 4. jia2016_eai045_atp_x_genotype.csv (19 rows) — NEW (doc-agent cross-verified)
+### 4. jia2016_eai045_atp_x_genotype.csv (19 rows) - NEW (doc-agent cross-verified)
 Jia 2016 Nature (PMC4929832) Table 1 + Ext Data 4. EAI045 enzyme IC50 at
 1/10/100/1000 uM ATP x WT/L858R/T790M/L858R+T790M (HTRF, EGFR 696-1022, 12-point
 curves in duplicate, conditions optimized at EACH ATP level - not
@@ -62,7 +62,7 @@ same-everything-but-ATP). Frozen package has EAI045 only at single 1mM ATP
 (Zhao2024); cross-source values consistent (L858R@1mM 9 vs 9.3 nM). ALLOSTERIC
 ATP-noncompetitive: mechanism control, not competitive-core evidence.
 
-### 5. pubchem_ncgc_matched_panel.csv (103 rows) — NEW, structure-verified
+### 5. pubchem_ncgc_matched_panel.csv (103 rows) - NEW, structure-verified
 PubChem AIDs 1726/1727/1729/1731 (NCGC LANCE/HTRF): 26 compounds x 4 genotypes,
 AC50 uM dose-response. STRUCTURE-LEVEL dedupe: all 26 CIDs mapped by InChIKey to
 ChEMBL entries; 23 have ZERO EGFR activities in frozen raw 55k rows. Only

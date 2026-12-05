@@ -1,5 +1,5 @@
 """
-class_mapper.py — genotype -> Robichaux structural class, for feeding class
+class_mapper.py - genotype -> Robichaux structural class, for feeding class
 information into M3's shared network.
 
 Reuses the Task 1 catalog validator (batch2_curation_tools/task1_catalog_validator)

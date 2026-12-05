@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-single_task_baseline.py — M1: one small model per task, no sharing at all.
+single_task_baseline.py - M1: one small model per task, no sharing at all.
 
 For each of the 135 retained tasks, fits an independent model on just that
 task's own training rows (fingerprint -> scalar potency), using only that

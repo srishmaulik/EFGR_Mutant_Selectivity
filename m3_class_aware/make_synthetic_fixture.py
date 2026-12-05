@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-make_synthetic_fixture.py (M3) — extends m1_baseline's synthetic fixture with
+make_synthetic_fixture.py (M3) - extends m1_baseline's synthetic fixture with
 genotype-bearing task_keys and a tiny fake catalog, so class_mapper.py and
 train_class_aware.py can be run and checked end-to-end before the real
 task_manifest/catalog files are both available.
 
 Produces everything m1_baseline's fixture does (mtl_training_matrices.npz,
 row_manifest.csv, task_manifest.csv, split_assignments.csv) PLUS:
-  <out>/synthetic_st4_catalog.csv — a tiny fake Robichaux catalog, same
+  <out>/synthetic_st4_catalog.csv - a tiny fake Robichaux catalog, same
       columns load_catalog() expects.
 
 Task keys follow 'MUTANT|<genotype>|IC50|biochemical', matching the one

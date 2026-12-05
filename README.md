@@ -5,21 +5,21 @@ class. Stanford CS230 project (Anisha Jaiswal, Srish Maulik).
 
 ## Repo layout
 
-- `Data/` — raw source data packages (not code)
-- `dataset/` — the real dataset currently in use (`measurements_genotype_named.csv`) and `compute_fingerprints.py`, which builds molecular fingerprints from it
-- `egfr_clean/` — `genotype_to_class.csv`, the genotype-to-Robichaux-class mapping used throughout
-- `h1_real_data/` — the leakage-aware, class-balanced train/val/test split, and all H1 (class-sharing) model training/evaluation/plotting scripts
-- `h3_selectivity/` — the mutant-minus-WT selectivity (ΔpIC50) dataset builder, its checks, and the direct-delta training/scoring scripts
-- `batch2_curation_tools/` — the genotype-to-Robichaux-class catalog validator and comparability engine (pure Python stdlib, with its own tests)
-- `m0_baseline/`, `m1_baseline/`, `m3_class_aware/` — the M0 (mean), M1 (per-genotype ridge), and M3 (class-aware shared model) rungs of the M0-M3 architecture ladder. **Built and verified on synthetic fixtures only — not yet run on the real dataset.**
-- `fingerprint_model.py` — M2's training script (shared MLP, no class input)
-- `baseline.py` / `baseline_results.txt` — Srish's early ΔpIC50 (selectivity) baseline
+- `Data/` - raw source data packages (not code)
+- `dataset/` - the real dataset currently in use (`measurements_genotype_named.csv`) and `compute_fingerprints.py`, which builds molecular fingerprints from it
+- `egfr_clean/` - `genotype_to_class.csv`, the genotype-to-Robichaux-class mapping used throughout
+- `h1_real_data/` - the leakage-aware, class-balanced train/val/test split, and all H1 (class-sharing) model training/evaluation/plotting scripts
+- `h3_selectivity/` - the mutant-minus-WT selectivity (ΔpIC50) dataset builder, its checks, and the direct-delta training/scoring scripts
+- `batch2_curation_tools/` - the genotype-to-Robichaux-class catalog validator and comparability engine (pure Python stdlib, with its own tests)
+- `m0_baseline/`, `m1_baseline/`, `m3_class_aware/` - the M0 (mean), M1 (per-genotype ridge), and M3 (class-aware shared model) rungs of the M0-M3 architecture ladder. **Built and verified on synthetic fixtures only - not yet run on the real dataset.**
+- `fingerprint_model.py` - M2's training script (shared MLP, no class input)
+- `baseline.py` / `baseline_results.txt` - Srish's early ΔpIC50 (selectivity) baseline
 
 
 ## Setup
 
 Requires Python 3.10+ (developed on 3.10.12). There's no `requirements.txt`
-yet — install what each step below needs.
+yet - install what each step below needs.
 
 **Core deps** (needed almost everywhere): `numpy`, `pandas`, `matplotlib`
 
@@ -36,7 +36,7 @@ pip install rdkit torch unimol_tools huggingface_hub networkx scikit-learn openp
 ```
 
 If you're on a Mac with both a Homebrew `python3` and a conda `python`,
-make sure you install into and run with the same interpreter — `python3 -m pip install ...`
+make sure you install into and run with the same interpreter - `python3 -m pip install ...`
 followed by `python script.py` can silently use two different environments.
 
 ## Data you need before running anything
@@ -83,7 +83,7 @@ Run in this order from the repo root:
    ```
    python train_h1_unimol_mlp.py
    ```
-   This training script itself only needs numpy — the heavy deps are only
+   This training script itself only needs numpy - the heavy deps are only
    needed for the featurization step above.
 
 4. **Train the fingerprint-encoder architecture** (only needs numpy/pandas):
@@ -108,7 +108,7 @@ a model that predicts ΔpIC50 directly rather than through the H1 route.
 ## Reproducing the H3 selectivity pipeline
 
 `h3_selectivity/selectivity_builder.py` is a shared library (no CLI entry
-point) imported by the scripts below — run these directly, in this order:
+point) imported by the scripts below - run these directly, in this order:
 
 ```
 cd h3_selectivity
@@ -119,7 +119,7 @@ python join_split_report.py     # reports how the pairs land across train/val/te
 ```
 
 `data_checks/` holds additional one-off validation scripts (`similarity_audit.py`
-needs `rdkit`, optional). `DECISIONS.md` is a dated historical decision log —
+needs `rdkit`, optional). `DECISIONS.md` is a dated historical decision log -
 left as-is, including an old folder name it references.
 
 ## M0-M3 baseline ladder
@@ -150,8 +150,8 @@ See `batch2_curation_tools/README.md` for details.
 
 - On a Mac with conda, `python3` may resolve to a bare Homebrew install with
   none of the project's packages, while `python` resolves to the working
-  conda environment — always check `which python` / `python -c "import numpy"`
+  conda environment - always check `which python` / `python -c "import numpy"`
   if something fails with `ModuleNotFoundError` that seems like it shouldn't happen.
 - `mgn_eligible_fingerprints.npz` and `unimol_embeddings.npz` are gitignored
   and must be regenerated locally (see "Data you need before running
-  anything" above) — they will not appear on a fresh clone.
+  anything" above) - they will not appear on a fresh clone.

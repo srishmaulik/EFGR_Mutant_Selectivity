@@ -1,22 +1,22 @@
-# M0 — trivial baseline
+# M0 - trivial baseline
 
-For each task, predicts that task's own training-set mean for every row —
+For each task, predicts that task's own training-set mean for every row -
 no learning, no input used at all. This is the floor everything else has
 to clear to be worth anything:
 
-- **M0** — *this* — predict the training mean, no learning
-- **M1** — one specialist model per task, zero sharing
-- **M2** — one shared network across all retained tasks
-- **M3** — same shared network + Robichaux mutation-class info
+- **M0** - *this* - predict the training mean, no learning
+- **M1** - one specialist model per task, zero sharing
+- **M2** - one shared network across all retained tasks
+- **M3** - same shared network + Robichaux mutation-class info
 
 ## Files
 
-- `train_m0_baseline.py` — the whole thing. Imports `m1_baseline/data_loader.py`
+- `train_m0_baseline.py` - the whole thing. Imports `m1_baseline/data_loader.py`
   directly (sibling folder) so M0/M1/M2/M3 all load data through the
-  identical contract — same files, same validation checks, same frozen
+  identical contract - same files, same validation checks, same frozen
   split, so a comparison across all four is on matched data.
 
-There's no separate synthetic-fixture generator here — `m0_baseline` reuses
+There's no separate synthetic-fixture generator here - `m0_baseline` reuses
 `m1_baseline/make_synthetic_fixture.py`'s output directly, since M0 needs
 nothing M1 doesn't already have a fixture for.
 
@@ -25,7 +25,7 @@ nothing M1 doesn't already have a fixture for.
 Same blocker as M1 and M3: the real data files
 (`mtl_training_matrices.npz`, `row_manifest.csv`, `task_manifest.csv`,
 `split_assignments.csv`) aren't in the repo yet. Validated end-to-end
-against `m1_baseline`'s synthetic fixture instead — handles the same edge
+against `m1_baseline`'s synthetic fixture instead - handles the same edge
 cases correctly: a task with zero train rows is skipped and reported
 (nothing to average), a task with zero val rows is reported but excluded
 from the pooled metric (nothing to score against), rather than either
@@ -53,8 +53,8 @@ python3 train_m0_baseline.py \
 
 ## Output
 
-- `per_task_metrics.csv` — one row per task: n_train, n_val, the training
+- `per_task_metrics.csv` - one row per task: n_train, n_val, the training
   mean used as the prediction, val_mse, and a status flag (`OK`,
   `NO_TRAIN_ROWS`, or `NO_VAL_ROWS`).
-- `summary.json` — `pooled_val_masked_mse`: the same pooled-SSE-over-
+- `summary.json` - `pooled_val_masked_mse`: the same pooled-SSE-over-
   observed-entries quantity M1/M2/M3 all report, for one comparable table.

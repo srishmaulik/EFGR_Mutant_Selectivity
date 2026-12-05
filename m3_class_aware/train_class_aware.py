@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-train_class_aware.py — M3: shared network + Robichaux mutation class.
+train_class_aware.py - M3: shared network + Robichaux mutation class.
 
 Trains ONE shared network across all retained tasks (like M2), but with
 each row's fingerprint concatenated to a one-hot vector of its task's

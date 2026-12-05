@@ -1,38 +1,38 @@
-# M3 — shared network + Robichaux mutation class
+# M3 - shared network + Robichaux mutation class
 
 One shared network across all retained tasks (same as M2), but each row's
 fingerprint is concatenated with a one-hot vector of its task's Robichaux
 structural class before the network sees it. That's the *only*
-architectural difference from M2 — same depth, same hidden widths
+architectural difference from M2 - same depth, same hidden widths
 ([2048(+classes), 256, 190, 135]), same masked multi-task loss. Keeping
 everything else identical means an M2-vs-M3 gap traces to the class
 information itself, not to an incidental architecture change (unlike
-M1-vs-M2, where M1 deliberately uses ridge regression instead — see
+M1-vs-M2, where M1 deliberately uses ridge regression instead - see
 `m1_baseline/README.md`).
 
-- **M0** — predict the training mean, no learning
-- **M1** — one specialist model per task, zero sharing
-- **M2** — one shared network, no class information (already trained)
-- **M3** — *this* — same shared network + class information
+- **M0** - predict the training mean, no learning
+- **M1** - one specialist model per task, zero sharing
+- **M2** - one shared network, no class information (already trained)
+- **M3** - *this* - same shared network + class information
 
 ## Files
 
-- `class_mapper.py` — genotype → Robichaux class bucket. Reuses the Task 1
+- `class_mapper.py` - genotype → Robichaux class bucket. Reuses the Task 1
   catalog validator (`batch2_curation_tools/task1_catalog_validator/`)
-  rather than re-parsing genotypes — that code is already tested and
+  rather than re-parsing genotypes - that code is already tested and
   cross-checked. **Two things it currently guesses, flagged in its
   docstring, not silently assumed:** (1) how to pull a genotype out of a
-  `task_key` string (defaults to splitting on `|` and taking field 1 — the
+  `task_key` string (defaults to splitting on `|` and taking field 1 - the
   only real evidence is `EXCLUDED_TASK`'s shape; pass `--genotype-column`
   if `task_manifest.csv` turns out to carry its own genotype column
   instead), and (2) the exact spelling of "WT" / "C797S-only" sentinel
   genotypes, since Robichaux's own catalog doesn't contain them.
-- `model_class_aware.py` — the shared MLP: manual numpy forward/backward
-  + Adam (no torch — same reason as M1, torch isn't installed here).
-- `train_class_aware.py` — training/eval script. Imports
+- `model_class_aware.py` - the shared MLP: manual numpy forward/backward
+  + Adam (no torch - same reason as M1, torch isn't installed here).
+- `train_class_aware.py` - training/eval script. Imports
   `m1_baseline/data_loader.py` directly (sibling folder) so M1/M2/M3 all
   load data through the identical contract.
-- `make_synthetic_fixture.py` — a fake dataset + fake catalog with the same
+- `make_synthetic_fixture.py` - a fake dataset + fake catalog with the same
   file shapes as the real ones, for testing before real files exist.
 
 ## Class buckets
@@ -41,7 +41,7 @@ M1-vs-M2, where M1 deliberately uses ridge regression instead — see
 `T790Mlike_3S`, `T790Mlike_3R`, `C797S_only`, `WT_reference`,
 `Other_Unresolved` (catalog UNKNOWN/AMBIGUOUS, or no subdivision recorded
 for a class that has one). Order is fixed in `class_mapper.CLASS_BUCKETS`
-and must not change once a model is trained — it fixes which one-hot
+and must not change once a model is trained - it fixes which one-hot
 column is which.
 
 ## Status: blocked on two real-data dependencies
@@ -83,11 +83,11 @@ python3 train_class_aware.py \
 
 ## Output
 
-- `task_class_assignments.csv` — every task's resolved class bucket. Check
-  `Other_Unresolved` count first — a lot of unresolved tasks means the
+- `task_class_assignments.csv` - every task's resolved class bucket. Check
+  `Other_Unresolved` count first - a lot of unresolved tasks means the
   task_key→genotype parsing guess is probably wrong for the real data and
   needs `--genotype-column` instead.
-- `metrics.csv` — per-epoch train/val masked MSE.
-- `summary.json` — `best_val_masked_mse`, directly comparable to M1's
+- `metrics.csv` - per-epoch train/val masked MSE.
+- `summary.json` - `best_val_masked_mse`, directly comparable to M1's
   `pooled_val_masked_mse` and M2's `val_masked_mse`.
-- `checkpoint_best.npz` — the best-val-epoch weights.
+- `checkpoint_best.npz` - the best-val-epoch weights.

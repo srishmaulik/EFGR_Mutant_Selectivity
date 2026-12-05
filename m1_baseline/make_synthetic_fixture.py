@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-make_synthetic_fixture.py — builds a tiny fake dataset with EXACTLY the same
+make_synthetic_fixture.py - builds a tiny fake dataset with EXACTLY the same
 file layout and shape contract as the real frozen dataset, so M1's code can
 be run and checked end-to-end
 
