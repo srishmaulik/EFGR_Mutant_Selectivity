@@ -1,4 +1,4 @@
-# H1 embed-MLP + delta-training (Srish's H3 architecture, ported to H1)
+# H1 embed-MLP + delta-training
 
 What this adds on top of the original `train_h1_pca_mlp.py` (take-4):
 instead of PCA(50) + a small MLP, the fingerprint goes through a learned
