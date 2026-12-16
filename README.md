@@ -144,7 +144,6 @@ Robichaux has the lowest error in every comparison, but every 95% interval for t
 | **Frozen split** | `h1_real_data/split_assignments.csv`, `row_splits.csv` | Paper-level train/val/test assignments. Do not edit. |
 | **Detailed experiment log** | `h1_cv_and_test.md` | Every experiment, population, and caveat. |
 | **Full reproduction notes** | `REPRODUCIBILITY.md` | Longer technical guide with all caveats. |
-| **Old exploration** | `archive/` | Superseded work; nothing in it is used by the pipeline. |
 
 **Branch note.** The supporting NumPy cross-check (PCA + MLP, fingerprint encoder, Uni-Mol encoder), the leakage-aware split, and the direct-selectivity fine-tuning script live on the **`main`** branch under `h1_real_data/` (`train_h1_pca_mlp.py`, `train_h1_embed_mlp.py`, `train_h1_unimol_mlp.py`, `train_delta_direct.py`, `nn_models_np.py`, `grad_check.py`). Their saved results are `h1_pca_mlp_results.json`, `h1_embed_mlp_results.json`, `h1_unimol_mlp_results.json`, and `delta_direct_training_results.json`.
 

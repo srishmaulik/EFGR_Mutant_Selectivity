@@ -1,5 +1,0 @@
-CHECKABLE
-rows_checked_train_val=1247
-fraction_sign_agrees=1.0
-median_abs_difference=3.3306690738754696e-16
-Test-row target values were never converted or retained; test-row metadata such as the split label was read only to perform the filter before skipping non-train/val rows.

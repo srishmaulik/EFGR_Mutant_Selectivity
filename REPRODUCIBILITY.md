@@ -84,8 +84,6 @@ The primary PyTorch split is paper-held-out and permits some compound overlap. D
 | `modeling_prep_mtl_20261108_204359/` | Reference snapshot; code intentionally checks duplicate measurement copies. |
 | `m0_baseline/`, `m1_baseline/`, `m3_class_aware/` | Supporting architecture ladder; historical documentation describes synthetic-fixture verification. Not the final M06/U10 workflow. |
 | `fingerpprint_model.py` | Historical M2 shared-MLP script; spelling is intentional here because it matches the audited filename. |
-| `archive/` | Historical work. Some legacy scripts still reference historical layouts; not a deletion list. |
-| `archive/early_delta_baseline/` | Archived early baseline source and recorded output. |
 | `h1_cv_and_test.md` | Detailed experiment record, audit, diagnostics and exploratory follow-ups. |
 
 ## Read the implementation in this order
@@ -452,7 +450,7 @@ The main PyTorch test population contains no PACC rows according to the recorded
 
 ## Historical work and maintenance
 
-`archive/early_delta_baseline/` preserves the early baseline source and recorded output. It requires `modeling_prep_v3/modeling_pairs_primary.csv`, which was absent at that path in the audited checkout. It is not part of the primary report-reproduction workflow. The script uses current-working-directory-relative paths and writes `baseline_results.txt` there.
+Older exploration and superseded early baselines were removed from this branch before submission. They remain in the git history of earlier commits.
 
 The M0-M3 folders and historical scripts should not be presented as final real-data results merely because their names resemble baseline labels. Read their own loaders, fixture generation and documentation before use. The audit did not locate the previously described PCA/NumPy experiment scripts; their reproduction route remains unverified in this checkout.
 

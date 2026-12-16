@@ -1,1 +1,0 @@
-Data checksum comparison: PASS - before and after manifests are identical.
