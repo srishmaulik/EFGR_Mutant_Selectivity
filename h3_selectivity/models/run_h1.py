@@ -1,3 +1,4 @@
+"""H1 entry point: baselines, diagnostics, regularization sweep, and export of the final train/val/test CSVs."""
 import argparse
 import json
 import copy

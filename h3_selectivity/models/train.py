@@ -1,3 +1,4 @@
+"""Training loop: seeding, AdamW optimization, early stopping and best-weight restoration."""
 import copy
 import random
 

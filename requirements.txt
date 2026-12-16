@@ -1,0 +1,12 @@
+# Core packages used by the PyTorch H1/H3 pipeline (h3_selectivity/models/).
+# Versions are not pinned: we did not record a lock file during the project.
+# For exact numerical reproduction, match the original environment (see REPRODUCIBILITY.md).
+numpy
+pandas
+scipy
+torch
+rdkit
+pytest
+
+# Only needed to rebuild the Uni-Mol embedding cache (version used in the project):
+unimol_tools==0.1.6

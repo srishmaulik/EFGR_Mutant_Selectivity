@@ -1,3 +1,4 @@
+"""Final test inference: averages the 20 saved models, blends 50/50, and writes the test predictions and summary."""
 import json
 from pathlib import Path
 

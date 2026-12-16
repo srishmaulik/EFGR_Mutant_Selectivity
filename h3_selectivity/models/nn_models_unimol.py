@@ -1,3 +1,4 @@
+"""PyTorch encoder for frozen Uni-Mol embeddings plus descriptors; same gated head as nn_models."""
 import torch
 from torch import nn
 

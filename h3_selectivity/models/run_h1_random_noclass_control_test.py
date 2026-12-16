@@ -1,3 +1,4 @@
+"""Rebuilds the random-group control models and checks that they reproduce the validation reference."""
 import csv
 import json
 import time

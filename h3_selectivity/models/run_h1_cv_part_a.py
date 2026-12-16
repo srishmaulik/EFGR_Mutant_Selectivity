@@ -1,5 +1,7 @@
+"""Five-fold paper-grouped cross-validation inside the training data (fixed U10 and M06 recipes)."""
 import csv
 import json
+import sys
 import time
 from copy import deepcopy
 from pathlib import Path
@@ -13,7 +15,7 @@ from . import config as cfg, features, features_unimol, groupings, nn_data_h1
 from . import tune_h1_v2 as v2
 
 
-PYTHON = Path("/Users/srishmaulik/EFGR_Mutant_Selectivity/.venv/bin/python")
+PYTHON = Path(sys.executable)  # the interpreter you launched this script with (was a hard-coded personal path)
 OUT_ROOT = cfg.ROOT / "h3_selectivity/outputs/models_run1/h1_cv_part_a"
 REPORT_PATH = cfg.ROOT / "h1_cv_and_test.md"
 TRAIN_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_train_final.csv"

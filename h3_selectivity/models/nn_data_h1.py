@@ -1,3 +1,4 @@
+"""Turns H1 potency tables into model tensors (molecule features, group ids, assay ids)."""
 import numpy as np
 import torch
 

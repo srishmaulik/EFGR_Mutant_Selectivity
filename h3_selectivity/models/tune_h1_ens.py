@@ -1,3 +1,4 @@
+"""Seed-ensemble helpers and evaluation for the selected H1 recipes."""
 import argparse
 import ast
 import csv
@@ -18,7 +19,7 @@ from . import config as cfg, metrics, train
 from . import tune_h1_v2 as v2
 
 
-PYTHON = Path("/Users/srishmaulik/EFGR_Mutant_Selectivity/.venv/bin/python")
+PYTHON = Path(sys.executable)  # the interpreter you launched this script with (was a hard-coded personal path)
 SEARCH_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_search_v2.csv"
 OUT_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_ensemble.csv"
 CONFIG_IDS = ["U01", "U10", "M01", "M06"]

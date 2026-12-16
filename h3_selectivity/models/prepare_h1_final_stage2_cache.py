@@ -1,3 +1,4 @@
+"""Stage 2: checks the Uni-Mol cache and extends it to the final test molecules without using test labels."""
 import hashlib
 import importlib.metadata
 import json

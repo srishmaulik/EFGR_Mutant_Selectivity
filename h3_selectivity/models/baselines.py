@@ -1,3 +1,4 @@
+"""Simple baselines for H3 selectivity: global, per-class and per-genotype training means."""
 import numpy as np
 import pandas as pd
 

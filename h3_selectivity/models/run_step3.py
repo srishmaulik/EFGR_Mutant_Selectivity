@@ -1,3 +1,4 @@
+"""H3 paired-model workflow: tunes embedding size and delta penalty, then fits and scores the selectivity model."""
 import numpy as np
 import pandas as pd
 import torch

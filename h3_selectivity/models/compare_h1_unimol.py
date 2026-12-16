@@ -1,3 +1,4 @@
+"""Compares the Step 1 Morgan and Uni-Mol H1 runs on the same rows."""
 import numpy as np
 import pandas as pd
 

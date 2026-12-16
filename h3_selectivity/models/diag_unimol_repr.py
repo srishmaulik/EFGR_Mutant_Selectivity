@@ -1,3 +1,4 @@
+"""Prints what unimol_tools returns for a few molecules, to confirm the cls_repr vector shape."""
 import sys
 
 import numpy as np

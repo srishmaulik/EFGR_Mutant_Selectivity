@@ -1,3 +1,4 @@
+"""Stage 4: confirms the reconstructed models reproduce the reference validation scores before any test scoring."""
 import json
 from pathlib import Path
 

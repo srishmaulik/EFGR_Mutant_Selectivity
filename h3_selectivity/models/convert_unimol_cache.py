@@ -1,3 +1,4 @@
+"""Converts the original Uni-Mol cache to the safe format that loads without pickle."""
 import hashlib
 
 import numpy as np

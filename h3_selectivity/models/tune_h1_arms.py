@@ -1,3 +1,4 @@
+"""Reference grouping experiments: builds the Robichaux, exon and random group maps and trains each arm."""
 import ast
 import csv
 import os
@@ -15,7 +16,7 @@ from . import tune_h1_ens as ens
 from . import tune_h1_v2 as v2
 
 
-PYTHON = Path("/Users/srishmaulik/EFGR_Mutant_Selectivity/.venv/bin/python")
+PYTHON = Path(sys.executable)  # the interpreter you launched this script with (was a hard-coded personal path)
 OUT_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_ensemble.csv"
 SEARCH_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_search_v2.csv"
 TRAIN_SEEDS = [10, 11, 12, 13, 14]

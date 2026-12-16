@@ -1,3 +1,4 @@
+"""Turns H3 pair tables into model tensors (molecule features, class and assay ids)."""
 import torch
 
 from . import config as cfg, features

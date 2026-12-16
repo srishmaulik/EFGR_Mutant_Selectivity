@@ -1,3 +1,4 @@
+"""PyTorch models: Morgan + descriptor encoder, genotype embedding, and the class-gated potency head."""
 import torch
 import torch.nn.functional as F
 from torch import nn

@@ -1,3 +1,4 @@
+"""Loads cached frozen Uni-Mol molecule embeddings and prepares them as model features."""
 import json
 
 import numpy as np

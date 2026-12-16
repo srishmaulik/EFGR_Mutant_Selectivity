@@ -1,3 +1,4 @@
+"""Second-round H1 search over Morgan and Uni-Mol recipes; its helpers are reused by later scripts."""
 import argparse
 import ast
 import csv
@@ -21,7 +22,7 @@ from .nn_models_unimol import DeepUniMolPhyschemEncoder
 from .tune_h1_report import jaggedness, mean_se, regime
 
 
-PYTHON = Path("/Users/srishmaulik/EFGR_Mutant_Selectivity/.venv/bin/python")
+PYTHON = Path(sys.executable)  # the interpreter you launched this script with (was a hard-coded personal path)
 OUT_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_search_v2.csv"
 UNIMOL_NPZ = cfg.OUT_DIR / "h1_embeddings" / "unimol" / "unimol_cls_safe.npz"
 UNIMOL_SHA = "6ad2d40a83c4dc8d34f843fead65b854027162881e37af9cc0c2cb217c20b37c"
@@ -837,7 +838,7 @@ def print_summary():
         best = state[track]["best"]
         if best:
             print(f"BEST {track}: {best['run_id']} val_mae_mean={best['val_mae_mean']}", flush=True)
-    cmd = "cd /Users/srishmaulik/EFGR_Mutant_Selectivity && perl -e 'my $t=shift; alarm $t; exec @ARGV' 1800 caffeinate -s -- ./.venv/bin/python -m h3_selectivity.models.tune_h1_v2 --stage first"
+    cmd = f"cd {cfg.ROOT} && {sys.executable} -m h3_selectivity.models.tune_h1_v2 --stage first"
     print(f"RESUME_COMMAND: {cmd}", flush=True)
 
 

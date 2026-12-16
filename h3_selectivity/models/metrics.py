@@ -1,3 +1,4 @@
+"""Evaluation metrics (MAE, MSE, Pearson and Spearman) and the paired paper-level bootstrap."""
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr

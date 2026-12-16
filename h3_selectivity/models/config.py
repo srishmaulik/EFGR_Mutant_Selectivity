@@ -1,3 +1,4 @@
+"""Central settings: paths, feature sizes, class order, and expected row counts checked by data.py."""
 from pathlib import Path
 MORGAN_RADIUS = 2
 MORGAN_BITS = 2048

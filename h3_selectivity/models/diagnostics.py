@@ -1,3 +1,4 @@
+"""Post-hoc diagnostics for the H3 model: ensemble test predictions, nearest-train similarity and within-document correlation."""
 import numpy as np
 import pandas as pd
 import torch

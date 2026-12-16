@@ -1,3 +1,4 @@
+"""Builds the H1 potency table: eligible measurements, replicate collapsing, class filtering and H3 overlap filtering."""
 from dataclasses import dataclass
 
 import numpy as np

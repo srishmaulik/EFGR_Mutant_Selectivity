@@ -1,3 +1,4 @@
+"""Stage 3: trains the 20 fixed final models (10 Morgan M06 and 10 Uni-Mol U10) and saves best-validation checkpoints."""
 import ast
 import csv
 import json
@@ -14,7 +15,7 @@ from . import config as cfg, features, features_unimol, groupings, nn_data_h1, t
 from . import tune_h1_v2 as v2
 
 
-PYTHON = Path("/Users/srishmaulik/EFGR_Mutant_Selectivity/.venv/bin/python")
+PYTHON = Path(sys.executable)  # the interpreter you launched this script with (was a hard-coded personal path)
 SEARCH_CSV = cfg.OUT_DIR / "h1_embeddings" / "h1_search_v2.csv"
 SAFE_CACHE = cfg.OUT_DIR / "h1_embeddings" / "unimol" / "unimol_cls_safe.npz"
 OUT_DIR = cfg.ROOT / "h3_selectivity/outputs/models_run1/h1_final_prep/stage3_fixed_ensembles"

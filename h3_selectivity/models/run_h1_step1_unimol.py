@@ -1,3 +1,4 @@
+"""Step 1 run for the frozen Uni-Mol features: fixed train-to-validation fit with hashes recorded."""
 import argparse
 import copy
 import hashlib

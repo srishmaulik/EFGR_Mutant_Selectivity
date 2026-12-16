@@ -1,3 +1,4 @@
+"""Writes the tuning report: regime labels, verdicts and leaderboard tables."""
 import json
 from pathlib import Path
 

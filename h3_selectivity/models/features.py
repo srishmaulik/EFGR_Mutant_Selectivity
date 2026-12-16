@@ -1,3 +1,4 @@
+"""Molecule features: standardized SMILES, 2,048-bit Morgan fingerprints and 7 RDKit descriptors, with train-only scaling."""
 import json
 from dataclasses import dataclass
 

@@ -1,3 +1,4 @@
+"""Genotype groupings (Robichaux class, exon, random) and the gate order used by the class-gated head."""
 import numpy as np
 
 from . import config as cfg

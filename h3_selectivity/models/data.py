@@ -1,3 +1,4 @@
+"""Loads and verifies the H3 selectivity pairs and the frozen split (hash and count checks)."""
 import hashlib
 from dataclasses import dataclass
 

@@ -1,3 +1,4 @@
+"""Compares Robichaux, exon and random groupings on the 730 rows supported by every random map, with paired bootstrap."""
 import json
 from pathlib import Path
 

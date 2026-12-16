@@ -1,3 +1,4 @@
+"""First-round H1 tuning script and shared helpers (data loading, features, model building)."""
 import copy
 import json
 import os

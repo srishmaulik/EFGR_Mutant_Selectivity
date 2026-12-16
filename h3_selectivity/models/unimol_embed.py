@@ -1,3 +1,4 @@
+"""Builds the cache of frozen Uni-Mol molecule embeddings (needs unimol_tools)."""
 import argparse
 import importlib.metadata
 import json

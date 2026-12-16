@@ -144,6 +144,7 @@ Robichaux has the lowest error in every comparison, but every 95% interval for t
 | **Frozen split** | `h1_real_data/split_assignments.csv`, `row_splits.csv` | Paper-level train/val/test assignments. Do not edit. |
 | **Detailed experiment log** | `h1_cv_and_test.md` | Every experiment, population, and caveat. |
 | **Full reproduction notes** | `REPRODUCIBILITY.md` | Longer technical guide with all caveats. |
+| **Old exploration** | `archive/` | Superseded work; nothing in it is used by the pipeline. |
 
 **Branch note.** The supporting NumPy cross-check (PCA + MLP, fingerprint encoder, Uni-Mol encoder), the leakage-aware split, and the direct-selectivity fine-tuning script live on the **`main`** branch under `h1_real_data/` (`train_h1_pca_mlp.py`, `train_h1_embed_mlp.py`, `train_h1_unimol_mlp.py`, `train_delta_direct.py`, `nn_models_np.py`, `grad_check.py`). Their saved results are `h1_pca_mlp_results.json`, `h1_embed_mlp_results.json`, `h1_unimol_mlp_results.json`, and `delta_direct_training_results.json`.
 
@@ -154,11 +155,10 @@ git clone -b AI203 https://github.com/srishmaulik/EFGR_Mutant_Selectivity.git
 cd EFGR_Mutant_Selectivity
 python3 -m venv .venv
 source .venv/bin/activate
-pip install numpy pandas torch rdkit pytest
-pip install unimol_tools==0.1.6      # only needed to rebuild the Uni-Mol cache
+pip install -r requirements.txt      # includes unimol_tools, needed only to rebuild the Uni-Mol cache
 ```
 
-There is no pinned dependency file, so these install the latest versions. If you need the exact numbers, match the original environment (see `REPRODUCIBILITY.md`).
+`requirements.txt` lists the packages without pinned versions, because we did not record a lock file. If you need the exact numbers, match the original environment (see `REPRODUCIBILITY.md`).
 
 ### Choose a route
 

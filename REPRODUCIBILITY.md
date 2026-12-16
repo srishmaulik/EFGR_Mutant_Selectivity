@@ -161,7 +161,7 @@ Do not overwrite an existing working environment. Obtain the tested package vers
 
 Known package families include NumPy, pandas, PyTorch, RDKit and Uni-Mol tooling. Plotting, tests, spreadsheet/PDF ingestion and historical scripts may require additional dependencies. Install only from a verified environment specification rather than assuming the newest versions reproduce the original run.
 
-**Portability warning:** the audit found absolute interpreter paths in `tune_h1_v2.py`, `prepare_h1_final_stage3_ensembles.py` and `run_h1_cv_part_a.py`. Inspect and resolve machine-specific launch assumptions before execution. Using `.venv/bin/python` at the shell does not automatically repair absolute paths inside a script.
+**Portability note:** earlier versions of six scripts hard-coded a personal interpreter path. They now use the interpreter you launch them with (`sys.executable`).
 
 ## Required inputs and local artifacts
 
