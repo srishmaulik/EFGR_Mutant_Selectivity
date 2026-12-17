@@ -79,8 +79,8 @@ The primary PyTorch split is paper-held-out and permits some compound overlap. D
 | `batch2_curation_tools/` | Catalog validation and comparability-rule tooling. |
 | `h3_selectivity/outputs/models/h1_embeddings/` | Mixed configuration ledgers, reports, local inputs and generated artifacts; inspect tracking status per file. |
 | `h3_selectivity/outputs/models_run1/` | Ignored final checkpoints, predictions, CV and diagnostic artifacts. Some diagnostic source scripts also live here. |
-| `Data/` | Raw/source data packages; generally ignored, although some files may already be tracked. |
-| `modeling_prep_mtl_20261108_204359 2/` | Active prepared-data snapshot, including `measurements_genotype_named.csv`; local/ignored. |
+| `Data/` | Raw/source data packages. Some files are committed; others are not. |
+| `modeling_prep_mtl_20261108_204359 2/` | Active prepared-data snapshot, including `measurements_genotype_named.csv`, which is committed. Other files in the folder (specific final input CSVs and caches) are not. |
 | `modeling_prep_mtl_20261108_204359/` | Reference snapshot; code intentionally checks duplicate measurement copies. |
 | `m0_baseline/`, `m1_baseline/`, `m3_class_aware/` | Supporting architecture ladder; historical documentation describes synthetic-fixture verification. Not the final M06/U10 workflow. |
 | `fingerpprint_model.py` | Historical M2 shared-MLP script; spelling is intentional here because it matches the audited filename. |
@@ -452,7 +452,7 @@ The main PyTorch test population contains no PACC rows according to the recorded
 
 Older exploration and superseded early baselines were removed from this branch before submission. They remain in the git history of earlier commits.
 
-The M0-M3 folders and historical scripts should not be presented as final real-data results merely because their names resemble baseline labels. Read their own loaders, fixture generation and documentation before use. The audit did not locate the previously described PCA/NumPy experiment scripts; their reproduction route remains unverified in this checkout.
+The M0-M3 folders and historical scripts should not be presented as final real-data results merely because their names resemble baseline labels. Read their own loaders, fixture generation and documentation before use. The NumPy experiment scripts and saved results are now included under `h1_real_data/` (first committed on `main`, commit `f6e193c4412d75c5a5045bccd3d1a3a59ba21fb3`). Their reproduction route is documented in the README but has not been rerun end to end; the H3 script's validation/test CSVs are not committed.
 
 Preserve frozen split/mapping identities, configuration ledgers and original results. Avoid moving the dense model package or ignored artifact directories until imports, fixed paths and checkpoint reconstruction have been checked. Keep post-submission packaging changes distinguishable from the original experiment history.
 

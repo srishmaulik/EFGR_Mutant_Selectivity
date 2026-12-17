@@ -1,0 +1,49 @@
+{
+  "A_class_aware_ridge": {
+    "n": 1090,
+    "mse": 1.475784496614145,
+    "mae": 0.9744751956434207
+  },
+  "B_per_genotype_ridge": {
+    "n": 1086,
+    "mse": 1.4816283183482712,
+    "mae": 0.9356433957843829
+  },
+  "C_random_grouping_ridge": {
+    "n": 1090,
+    "mse": 1.4317175358461134,
+    "mae": 0.9618589179594391
+  },
+  "D_no_class_ridge": {
+    "n": 1090,
+    "mse": 1.3899957218675325,
+    "mae": 0.9477831244462344
+  },
+  "alphas_chosen": {
+    "A": 300.0,
+    "C": 300.0,
+    "D": 300.0
+  },
+  "note": "lower mse/mae is better. B's n may be < A/C/D's n because some genotypes have too few train rows to fit a per-genotype model (see per_genotype_info.json). Compare A vs C to isolate whether REAL class-sharing beats an arbitrary grouping with the same structure; compare A vs D to see whether class info helps at all over a single pooled model.",
+  "random_class_assignment_used_for_C": {
+    "AMBIGUOUS_PANEL": "PACC",
+    "C797S": "T790M-like-3R",
+    "C797S+Ex19del+T790M": "T790M-like-3S",
+    "C797S+L858R": "Classical-Like",
+    "C797S+L858R+T790M": "Classical-Like",
+    "C797S+T790M": "WT",
+    "Ex19del": "WT",
+    "Ex19del+L858R+T790M": "WT",
+    "Ex19del+T790M": "WT",
+    "Ex20ins": "PACC",
+    "Ex20ins+T790M": "T790M-like-3R",
+    "G719C": "PACC",
+    "G719S": "T790M-like-3S",
+    "L858R": "T790M-like-3R",
+    "L858R+T790M": "PACC",
+    "L861Q": "T790M-like-3R",
+    "S768I": "T790M-like-3R",
+    "T790M": "T790M-like-3S",
+    "WT": "T790M-like-3S"
+  }
+}

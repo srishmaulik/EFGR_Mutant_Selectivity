@@ -1,0 +1,32 @@
+{
+  "n_pairs_train": 1106,
+  "before_finetune": {
+    "val": {
+      "n": 251,
+      "mse": 0.9953845937943958,
+      "mae": 0.7905666157098775,
+      "pearson": 0.6478602569339531
+    },
+    "test": {
+      "n": 208,
+      "mse": 0.7896352773255052,
+      "mae": 0.7269711397978766,
+      "pearson": 0.7176255457162125
+    }
+  },
+  "after_finetune": {
+    "val": {
+      "n": 251,
+      "mse": 0.8914547220550408,
+      "mae": 0.7188088686561649,
+      "pearson": 0.6758916920164251
+    },
+    "test": {
+      "n": 208,
+      "mse": 0.7760432794948253,
+      "mae": 0.7053217902485037,
+      "pearson": 0.7707149646287692
+    }
+  },
+  "note": "before = inference only (model trained on absolute pIC50, delta computed by subtraction); after = same model fine-tuned directly on paired delta loss. Only usable_exact pairs used; val/test docs match Srish's own h3_val/test_unpivoted files."
+}

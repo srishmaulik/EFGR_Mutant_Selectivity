@@ -57,7 +57,7 @@ flowchart LR
 
 **Class mapping.** `egfr_clean/genotype_to_class.csv` maps each genotype to a Robichaux structural class. Class order affects predictions, so do not edit it.
 
-**Splits.** Frozen split files (`h1_real_data/split_assignments.csv`, `row_splits.csv`) split by source paper into train/validation/test. Main validation has 1,002 rows. Main test has 734 rows from 69 papers. The primary PyTorch split is paper-held-out and permits some compound overlap. The supporting NumPy experiments (on `main`) used a stricter compound-aware, class-balanced split in which a few widely tested reference compounds are exempt.
+**Splits.** Frozen split files (`h1_real_data/split_assignments.csv`, `row_splits.csv`) split by source paper into train/validation/test. Main validation has 1,002 rows. Main test has 734 rows from 69 papers. The primary PyTorch split is paper-held-out and permits some compound overlap. The supporting NumPy experiments (`h1_real_data/`) used a stricter compound-aware, class-balanced split in which a few widely tested reference compounds are exempt.
 
 **Molecular features.**
 - Morgan fingerprint: 2,048 bits, radius 2 (RDKit).
@@ -114,7 +114,7 @@ Robichaux has the lowest error in every comparison, but every 95% interval for t
 - Wild-type is hardest: wild-type test MAE 0.972 versus 0.665 to 0.829 for mutant classes, and wild-type is predicted too low on average.
 - Seen compounds (68 test rows) versus unseen (666 rows): the error gap narrows inside the nine papers that contain both.
 
-**Selectivity (H3).** The paired-training experiment (1,106 train, 251 validation and 208 test pairs) reports test MSE 0.790 for inference only and 0.776 after fine-tuning on the gap, with test correlation 0.718 and 0.771. It starts from the NumPy encoder with gated head and is implemented in `h1_real_data/train_delta_direct.py` on the `main` branch; its saved output is `delta_direct_training_results.json`. That script has some hard-coded input paths from our working environment, so it is not a one-command rerun. The PyTorch subtraction-only evaluation on 196 matched pairs is a different population.
+**Selectivity (H3).** The paired-training experiment (1,106 train, 251 validation and 208 test pairs) reports test MSE 0.790 for inference only and 0.776 after fine-tuning on the gap, with test correlation 0.718 and 0.771. It starts from the NumPy encoder with gated head and is implemented in `h1_real_data/train_delta_direct.py`; its saved output is `delta_direct_training_results.json`. Rerunning it needs the locally generated H3 validation/test CSVs. The PyTorch subtraction-only evaluation on 196 matched pairs is a different population.
 
 **Limitations.** Only our own models were compared, not published predictors. The main test set has no PACC rows. Assay conditions such as ATP concentration are missing. Class labels are curated by hand. Different experiments use different data subsets.
 
@@ -145,7 +145,31 @@ Robichaux has the lowest error in every comparison, but every 95% interval for t
 | **Detailed experiment log** | `h1_cv_and_test.md` | Every experiment, population, and caveat. |
 | **Full reproduction notes** | `REPRODUCIBILITY.md` | Longer technical guide with all caveats. |
 
-**Branch note.** The supporting NumPy cross-check (PCA + MLP, fingerprint encoder, Uni-Mol encoder), the leakage-aware split, and the direct-selectivity fine-tuning script live on the **`main`** branch under `h1_real_data/` (`train_h1_pca_mlp.py`, `train_h1_embed_mlp.py`, `train_h1_unimol_mlp.py`, `train_delta_direct.py`, `nn_models_np.py`, `grad_check.py`). Their saved results are `h1_pca_mlp_results.json`, `h1_embed_mlp_results.json`, `h1_unimol_mlp_results.json`, and `delta_direct_training_results.json`.
+### Supporting NumPy cross-check (`h1_real_data/`)
+
+An independent NumPy implementation, used to check that the class effect does not depend on one framework. These files were first committed on `main` (commit `f6e193c4412d75c5a5045bccd3d1a3a59ba21fb3`) and are copied onto this branch unchanged, except that the hard-coded input paths in `train_delta_direct.py` were replaced (see the H3 note below). It uses a stricter leakage-aware split (`row_splits_leakage_aware.csv`, built by `make_split_leakage_aware.py`; a few widely tested reference compounds are exempt) and fingerprint-only features (no RDKit descriptors). Its results are a separate track from the PyTorch results above and should not be pooled with them.
+
+| What | File | Output |
+|---|---|---|
+| Ridge, real vs. random vs. no class (Take 1) | `train_h1_comparison.py` | `h1_comparison_results.json` |
+| Within-paper demeaning (Take 2) | `train_h1_within_doc.py` | `h1_within_doc_results.json` |
+| PCA(50) + MLP (Take 3 and 4) | `train_h1_pca_mlp.py` | `h1_pca_mlp_results.json` |
+| Fingerprint encoder + gated head | `train_h1_embed_mlp.py`, `nn_models_np.py` | `h1_embed_mlp_results.json` |
+| Uni-Mol encoder + gated head | `featurize_unimol.py`, `train_h1_unimol_mlp.py` | `h1_unimol_mlp_results.json` |
+| Gradient check of the NumPy backward pass | `grad_check.py` | printed |
+| H3: inference-only vs. fine-tuned on the gap | `train_delta_direct.py` | `delta_direct_training_results.json` |
+| Class mapping rules used here | `class_map_rulebased.py` | n/a |
+
+To rerun it, first build the fingerprint file and place it next to the scripts, then run from `h1_real_data/`:
+
+```bash
+cd "modeling_prep_mtl_20261108_204359 2" && python3 compute_fingerprints.py && cp mgn_eligible_fingerprints.npz ../h1_real_data/ && cd ../h1_real_data
+python3 train_h1_pca_mlp.py        # needs numpy and pandas only
+python3 train_h1_embed_mlp.py
+python3 grad_check.py
+```
+
+**H3 provenance (`train_delta_direct.py`, 1,106 / 251 / 208 pairs).** The script and its saved result (`delta_direct_training_results.json`) are committed and report the expected counts and scores. The original run read the pair table from `/tmp/pairs_v2.csv` and the validation/test files from `/mnt/user-data/uploads/`. The script now points to `h3_selectivity/outputs/delta_pic50_pairs_v2.csv` (committed) and `h3_selectivity/outputs/models/h1_embeddings/h3_{val,test}_unpivoted_exact.csv`. Two caveats: the two `h3_*_unpivoted_exact.csv` files are **not in the repo**, and the result JSON does not store the exact pair IDs. We have not confirmed that a rerun reproduces the exact split, so treat this experiment as partly verified. The saved JSON can be checked without rerunning.
 
 ### Setup
 
@@ -170,7 +194,7 @@ pip install -r requirements.txt      # includes unimol_tools, needed only to reb
 
 ### Run the tests
 
-These commands ran successfully when we checked them (the data, metrics and baseline tests pass without torch; tests that touch the neural network need `torch`):
+Test files are included. We have **not** recorded a passing result for these exact commands as written, so run them yourself. Tests that touch the neural network need `torch` and `rdkit`:
 
 ```bash
 python -m pytest h3_selectivity/models/tests/test_data.py h3_selectivity/models/tests/test_metrics.py h3_selectivity/models/tests/test_baselines.py
@@ -180,7 +204,14 @@ python -m pytest h3_selectivity/models/tests          # full model tests, needs 
 
 ### Run the pipeline, in order
 
-Run from the repository root. Read each script first, because some append to report files.
+Run from the repository root. Read each script first. Warnings:
+
+- Step 1's final-sweep also runs a regularization sweep. Historical sweeps are optional and are not needed to reuse the fixed final models.
+- Step 2 **retrains** all 20 models.
+- Step 3 appends to the results report.
+- Step 4 writes prediction files and appends text to the report.
+
+Back up or commit your working tree before running them.
 
 ```bash
 # 1. (once) prepared train/val/test CSVs are written by export_final_h1_splits in run_h1.py
@@ -211,7 +242,9 @@ python build_delta_pic50.py
 python coverage_report.py
 ```
 
-**Inputs and what is not in the repo.** The raw measurements CSV, the class map, the frozen split files and the model-selection ledgers are committed. Uni-Mol caches, trained checkpoints and some prepared CSVs are large or generated, so they are not committed; the steps above rebuild them. `REPRODUCIBILITY.md` lists every input path.
+**Inputs and what is not in the repo.** Committed: the active measurements file (`modeling_prep_mtl_20261108_204359 2/measurements_genotype_named.csv`), some `Data/` package files, the class map, the frozen split files, the H3 pair table and the model-selection ledgers. Not committed: specific final input CSVs, Uni-Mol caches, trained checkpoints and some diagnostic files. `REPRODUCIBILITY.md` lists the input paths.
+
+**What a fresh clone can and cannot do.** You can inspect the code, saved results and ledgers, and run the unit tests. You cannot currently rerun every final table, because the missing artifacts above, or the exact steps that regenerate them, are not recorded here.
 
 **Using the model.** The model needs a SMILES string, an assay-format category, and a **class label** for the mutation (from `egfr_clean/genotype_to_class.csv`). It does not predict the class of an unknown mutation.
 
